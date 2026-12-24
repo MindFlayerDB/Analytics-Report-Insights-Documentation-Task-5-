@@ -1,0 +1,1201 @@
+account_id,signup_quarter,plan_tier,industry,acquisition_channel,cac_usd,mrr_usd,tenure_months,monthly_active_users,support_tickets_90d,onboarding_completed,nps_score,churned
+ACC-5000,2025-Q4,Starter,Healthcare,Paid Search,1487.72,79.0,13,4,2,1,71,0
+ACC-5001,2026-Q1,Growth,Retail,Outbound Sales,1527.2,299.0,4,9,4,1,34,1
+ACC-5002,2026-Q4,Starter,FinTech,Organic / SEO,278.37,79.0,2,4,4,1,88,0
+ACC-5003,2025-Q3,Starter,FinTech,Partner Referral,460.27,79.0,16,4,5,0,88,0
+ACC-5004,2026-Q2,Starter,Healthcare,Organic / SEO,495.74,79.0,5,2,4,0,45,1
+ACC-5005,2026-Q4,Growth,FinTech,Partner Referral,878.53,249.0,1,8,2,1,35,1
+ACC-5006,2025-Q4,Growth,FinTech,Paid Search,2307.34,249.0,13,19,3,1,50,0
+ACC-5007,2026-Q4,Growth,Retail,Organic / SEO,432.07,249.0,2,16,3,0,56,0
+ACC-5008,2026-Q2,Growth,Logistics,Partner Referral,619.22,249.0,5,6,4,1,33,1
+ACC-5009,2026-Q3,Starter,Healthcare,Paid Search,1182.31,179.0,4,4,2,1,76,0
+ACC-5010,2026-Q1,Enterprise,Healthcare,Partner Referral,935.25,999.0,10,36,1,1,64,0
+ACC-5011,2026-Q1,Growth,Logistics,Outbound Sales,1226.95,249.0,10,16,0,1,60,0
+ACC-5012,2025-Q4,Starter,Logistics,Organic / SEO,249.56,129.0,11,3,1,0,47,1
+ACC-5013,2026-Q4,Starter,Logistics,Partner Referral,503.1,179.0,1,1,5,0,42,1
+ACC-5014,2025-Q3,Starter,Retail,Outbound Sales,1174.33,129.0,8,2,5,0,60,1
+ACC-5015,2026-Q1,Growth,Logistics,Paid Search,1713.39,249.0,10,18,1,1,77,0
+ACC-5016,2026-Q2,Enterprise,Healthcare,Paid Search,3359.01,899.0,7,55,1,1,78,0
+ACC-5017,2026-Q1,Growth,Logistics,Organic / SEO,447.31,299.0,10,13,1,1,60,0
+ACC-5018,2026-Q3,Enterprise,FinTech,Partner Referral,976.84,899.0,4,46,2,1,79,0
+ACC-5019,2026-Q4,Growth,FinTech,Outbound Sales,1914.42,249.0,2,18,3,0,87,0
+ACC-5020,2025-Q3,Starter,Healthcare,Paid Search,904.81,99.0,11,3,6,0,34,1
+ACC-5021,2025-Q3,Starter,Retail,Paid Search,1358.08,129.0,9,2,2,1,25,1
+ACC-5022,2025-Q4,Growth,FinTech,Paid Search,1399.34,249.0,13,14,4,1,82,0
+ACC-5023,2026-Q2,Enterprise,Retail,Partner Referral,1169.54,899.0,7,37,2,1,81,0
+ACC-5024,2025-Q4,Starter,Retail,Organic / SEO,150.0,79.0,13,4,5,0,100,0
+ACC-5025,2026-Q4,Growth,Retail,Partner Referral,721.08,299.0,1,4,4,0,69,1
+ACC-5026,2025-Q4,Starter,Healthcare,Organic / SEO,412.96,79.0,5,2,8,0,61,1
+ACC-5027,2025-Q3,Starter,Healthcare,Partner Referral,374.06,129.0,16,4,1,1,89,0
+ACC-5028,2026-Q2,Starter,Healthcare,Paid Search,1257.69,79.0,6,2,2,0,5,1
+ACC-5029,2026-Q3,Growth,Retail,Organic / SEO,375.6,249.0,2,10,7,0,71,1
+ACC-5030,2026-Q4,Enterprise,Retail,Outbound Sales,2770.38,899.0,2,52,1,1,68,0
+ACC-5031,2026-Q3,Enterprise,Retail,Paid Search,3315.74,949.0,3,28,4,1,44,1
+ACC-5032,2026-Q2,Enterprise,Logistics,Organic / SEO,900.58,999.0,7,40,2,1,76,0
+ACC-5033,2026-Q1,Growth,FinTech,Partner Referral,787.92,269.0,10,11,1,1,61,0
+ACC-5034,2025-Q4,Starter,Retail,Organic / SEO,249.5,79.0,4,1,5,0,85,1
+ACC-5035,2026-Q2,Growth,Retail,Outbound Sales,1541.23,269.0,7,11,3,1,87,0
+ACC-5036,2026-Q2,Starter,Retail,Partner Referral,416.58,79.0,4,2,2,1,61,1
+ACC-5037,2026-Q2,Growth,FinTech,Paid Search,1756.01,269.0,5,7,3,0,45,1
+ACC-5038,2025-Q4,Starter,Retail,Partner Referral,476.3,79.0,6,2,6,0,46,1
+ACC-5039,2026-Q1,Enterprise,FinTech,Outbound Sales,3154.31,949.0,10,36,1,1,79,0
+ACC-5040,2026-Q4,Growth,Logistics,Organic / SEO,419.93,249.0,2,12,3,1,75,0
+ACC-5041,2026-Q1,Starter,FinTech,Outbound Sales,708.47,79.0,4,2,6,0,50,1
+ACC-5042,2025-Q3,Starter,FinTech,Organic / SEO,344.91,79.0,16,3,3,1,60,0
+ACC-5043,2025-Q4,Enterprise,Healthcare,Outbound Sales,2698.01,899.0,13,45,2,1,68,0
+ACC-5044,2025-Q4,Growth,Retail,Paid Search,2372.74,249.0,13,16,3,1,68,0
+ACC-5045,2025-Q4,Growth,FinTech,Organic / SEO,290.38,249.0,13,12,0,1,78,0
+ACC-5046,2026-Q3,Enterprise,FinTech,Paid Search,3416.27,999.0,4,51,2,1,76,0
+ACC-5047,2026-Q3,Growth,Logistics,Outbound Sales,1670.49,249.0,4,14,6,0,59,0
+ACC-5048,2026-Q4,Starter,FinTech,Partner Referral,377.73,79.0,1,3,6,0,24,1
+ACC-5049,2025-Q3,Growth,Retail,Paid Search,2233.24,249.0,9,8,7,1,27,1
+ACC-5050,2025-Q4,Starter,FinTech,Organic / SEO,210.7,79.0,4,2,3,0,45,1
+ACC-5051,2026-Q4,Growth,Retail,Paid Search,1839.47,269.0,1,5,8,0,51,1
+ACC-5052,2025-Q3,Growth,FinTech,Organic / SEO,598.77,299.0,16,15,0,1,74,0
+ACC-5053,2026-Q1,Growth,FinTech,Outbound Sales,1371.27,349.0,10,17,3,1,78,0
+ACC-5054,2025-Q3,Growth,FinTech,Paid Search,2394.48,249.0,11,5,3,0,48,1
+ACC-5055,2026-Q3,Growth,FinTech,Outbound Sales,1955.14,269.0,4,19,3,1,66,0
+ACC-5056,2026-Q4,Enterprise,FinTech,Outbound Sales,2462.36,919.0,2,53,2,1,75,0
+ACC-5057,2026-Q1,Starter,Retail,Organic / SEO,242.73,79.0,6,1,8,0,59,1
+ACC-5058,2026-Q1,Enterprise,FinTech,Paid Search,2521.4,899.0,10,53,3,1,59,0
+ACC-5059,2026-Q3,Starter,Logistics,Paid Search,1468.72,79.0,4,4,2,0,66,0
+ACC-5060,2026-Q3,Growth,Retail,Organic / SEO,492.38,249.0,4,17,4,0,73,0
+ACC-5061,2026-Q2,Enterprise,FinTech,Partner Referral,988.99,919.0,7,41,0,1,81,0
+ACC-5062,2026-Q2,Starter,Retail,Organic / SEO,335.07,179.0,7,4,5,0,75,0
+ACC-5063,2025-Q3,Growth,FinTech,Partner Referral,653.8,249.0,16,17,4,0,96,0
+ACC-5064,2026-Q4,Growth,Retail,Partner Referral,578.62,249.0,2,13,1,1,69,0
+ACC-5065,2026-Q2,Starter,Retail,Partner Referral,573.54,79.0,7,3,7,0,86,0
+ACC-5066,2025-Q4,Starter,Healthcare,Paid Search,1150.57,129.0,13,5,5,0,83,0
+ACC-5067,2026-Q4,Growth,Retail,Partner Referral,769.71,249.0,2,16,1,1,83,0
+ACC-5068,2025-Q4,Starter,Logistics,Paid Search,1269.58,129.0,13,4,2,1,62,0
+ACC-5069,2026-Q1,Starter,Logistics,Paid Search,1356.55,129.0,6,3,3,1,40,1
+ACC-5070,2026-Q2,Starter,Healthcare,Organic / SEO,334.4,129.0,7,4,3,1,65,0
+ACC-5071,2026-Q1,Starter,Retail,Paid Search,1099.4,79.0,10,3,1,1,67,0
+ACC-5072,2026-Q2,Growth,FinTech,Partner Referral,607.38,249.0,7,11,1,1,77,0
+ACC-5073,2026-Q1,Growth,FinTech,Outbound Sales,1844.67,249.0,10,18,5,1,81,0
+ACC-5074,2025-Q4,Growth,Retail,Paid Search,1867.98,249.0,9,4,3,1,39,1
+ACC-5075,2026-Q3,Starter,FinTech,Outbound Sales,885.81,99.0,3,2,7,0,36,1
+ACC-5076,2025-Q3,Growth,Logistics,Partner Referral,540.47,349.0,16,11,2,1,66,0
+ACC-5077,2025-Q4,Starter,Healthcare,Organic / SEO,435.71,79.0,13,4,3,1,56,0
+ACC-5078,2026-Q3,Starter,Healthcare,Partner Referral,324.95,99.0,4,5,4,1,70,0
+ACC-5079,2026-Q3,Starter,FinTech,Organic / SEO,269.17,79.0,1,2,6,0,45,1
+ACC-5080,2025-Q4,Starter,FinTech,Partner Referral,626.89,79.0,13,3,3,0,100,0
+ACC-5081,2026-Q4,Growth,FinTech,Paid Search,1736.61,249.0,1,6,3,0,61,1
+ACC-5082,2026-Q3,Enterprise,Logistics,Partner Referral,1155.69,919.0,4,49,3,1,82,0
+ACC-5083,2026-Q4,Growth,Logistics,Paid Search,2000.84,249.0,2,14,1,1,77,0
+ACC-5084,2025-Q4,Starter,Healthcare,Organic / SEO,418.77,79.0,13,4,1,1,89,0
+ACC-5085,2025-Q4,Growth,Retail,Paid Search,2027.55,249.0,13,15,4,1,70,0
+ACC-5086,2025-Q4,Starter,FinTech,Organic / SEO,363.85,99.0,13,3,2,1,63,0
+ACC-5087,2026-Q3,Enterprise,FinTech,Outbound Sales,2894.37,899.0,4,37,1,1,84,0
+ACC-5088,2026-Q4,Starter,FinTech,Paid Search,831.57,79.0,1,2,5,0,60,1
+ACC-5089,2025-Q3,Growth,FinTech,Partner Referral,580.7,249.0,16,13,2,1,100,0
+ACC-5090,2026-Q2,Growth,FinTech,Partner Referral,764.12,299.0,7,15,3,1,76,0
+ACC-5091,2026-Q4,Starter,Retail,Paid Search,634.42,129.0,1,1,1,0,39,1
+ACC-5092,2026-Q3,Enterprise,Retail,Organic / SEO,790.27,899.0,4,45,8,0,76,0
+ACC-5093,2025-Q3,Starter,Retail,Partner Referral,424.19,79.0,16,5,6,1,50,0
+ACC-5094,2026-Q2,Enterprise,FinTech,Outbound Sales,2493.76,899.0,7,48,0,1,87,0
+ACC-5095,2026-Q4,Starter,Retail,Paid Search,1147.63,79.0,2,4,4,1,85,0
+ACC-5096,2026-Q4,Growth,Logistics,Outbound Sales,1882.84,349.0,1,4,2,1,16,1
+ACC-5097,2026-Q2,Starter,FinTech,Partner Referral,284.44,79.0,2,3,6,0,67,1
+ACC-5098,2026-Q4,Starter,Retail,Organic / SEO,292.48,79.0,2,5,3,1,66,0
+ACC-5099,2025-Q4,Starter,Retail,Partner Referral,401.87,79.0,9,1,1,0,57,1
+ACC-5100,2026-Q4,Growth,Logistics,Partner Referral,544.13,249.0,2,18,1,0,76,0
+ACC-5101,2026-Q1,Growth,Retail,Paid Search,1521.31,249.0,10,16,0,1,85,0
+ACC-5102,2026-Q4,Starter,Logistics,Partner Referral,430.82,79.0,1,2,10,0,20,1
+ACC-5103,2026-Q1,Starter,Logistics,Paid Search,1497.66,79.0,10,3,3,0,83,0
+ACC-5104,2026-Q1,Growth,Logistics,Partner Referral,492.58,249.0,10,11,1,1,78,0
+ACC-5105,2026-Q2,Starter,Healthcare,Partner Referral,359.9,129.0,7,5,2,1,83,0
+ACC-5106,2026-Q2,Growth,FinTech,Organic / SEO,325.43,249.0,7,14,3,1,85,0
+ACC-5107,2026-Q3,Starter,Healthcare,Partner Referral,150.0,79.0,4,4,2,0,89,0
+ACC-5108,2026-Q2,Growth,Logistics,Outbound Sales,1788.41,299.0,7,13,1,1,64,0
+ACC-5109,2026-Q1,Starter,FinTech,Paid Search,1353.56,99.0,10,4,2,1,63,0
+ACC-5110,2026-Q4,Enterprise,Logistics,Organic / SEO,861.17,899.0,2,55,2,1,84,0
+ACC-5111,2026-Q3,Starter,Healthcare,Outbound Sales,707.72,79.0,4,4,4,1,81,0
+ACC-5112,2026-Q1,Starter,Healthcare,Partner Referral,327.88,79.0,10,4,1,1,86,0
+ACC-5113,2026-Q3,Starter,FinTech,Paid Search,1314.55,99.0,4,4,4,1,93,0
+ACC-5114,2026-Q4,Growth,Retail,Paid Search,2193.27,249.0,2,11,3,1,68,0
+ACC-5115,2025-Q3,Growth,Healthcare,Partner Referral,651.0,249.0,16,19,3,1,86,0
+ACC-5116,2026-Q1,Starter,Retail,Paid Search,2069.38,79.0,7,2,5,0,43,1
+ACC-5117,2025-Q4,Starter,Healthcare,Partner Referral,477.05,179.0,13,3,3,1,61,0
+ACC-5118,2026-Q4,Enterprise,Retail,Organic / SEO,766.88,899.0,2,37,5,1,69,0
+ACC-5119,2026-Q3,Starter,Retail,Partner Referral,248.16,79.0,4,4,3,1,66,0
+ACC-5120,2026-Q3,Growth,Healthcare,Partner Referral,410.11,249.0,3,10,5,0,61,1
+ACC-5121,2026-Q2,Growth,FinTech,Partner Referral,643.13,349.0,7,12,1,1,82,0
+ACC-5122,2025-Q3,Growth,Healthcare,Paid Search,1394.98,249.0,12,4,6,0,58,1
+ACC-5123,2026-Q4,Starter,Healthcare,Partner Referral,439.34,179.0,1,2,5,0,59,1
+ACC-5124,2026-Q4,Starter,Logistics,Partner Referral,293.08,179.0,2,4,2,1,82,0
+ACC-5125,2026-Q4,Starter,Healthcare,Outbound Sales,898.55,79.0,2,5,4,1,89,0
+ACC-5126,2025-Q4,Starter,Retail,Paid Search,1244.93,79.0,9,2,7,0,58,1
+ACC-5127,2026-Q1,Enterprise,FinTech,Paid Search,2831.44,899.0,10,53,2,1,94,0
+ACC-5128,2026-Q1,Starter,FinTech,Organic / SEO,288.87,79.0,10,5,7,0,64,0
+ACC-5129,2026-Q4,Growth,Healthcare,Paid Search,1324.95,249.0,1,5,6,0,63,1
+ACC-5130,2025-Q4,Starter,Retail,Outbound Sales,1073.31,99.0,13,5,6,0,55,0
+ACC-5131,2026-Q2,Starter,Logistics,Outbound Sales,938.28,79.0,7,5,2,0,81,0
+ACC-5132,2026-Q3,Growth,Healthcare,Outbound Sales,1261.12,249.0,1,4,3,0,61,1
+ACC-5133,2026-Q3,Growth,Logistics,Outbound Sales,1444.02,249.0,4,12,0,1,74,0
+ACC-5134,2026-Q2,Growth,Logistics,Paid Search,1822.04,249.0,2,5,2,1,46,1
+ACC-5135,2026-Q2,Starter,Logistics,Organic / SEO,428.99,79.0,7,5,2,1,98,0
+ACC-5136,2026-Q3,Starter,Retail,Organic / SEO,155.89,99.0,4,5,1,1,69,0
+ACC-5137,2025-Q4,Starter,FinTech,Paid Search,1359.62,79.0,13,4,5,0,75,0
+ACC-5138,2025-Q4,Enterprise,Logistics,Partner Referral,1134.2,999.0,13,48,4,1,70,0
+ACC-5139,2025-Q4,Growth,FinTech,Organic / SEO,435.47,269.0,3,7,4,0,56,1
+ACC-5140,2026-Q3,Enterprise,FinTech,Paid Search,2948.15,949.0,4,32,2,1,89,0
+ACC-5141,2025-Q4,Starter,Logistics,Partner Referral,471.43,99.0,11,2,9,0,49,1
+ACC-5142,2025-Q4,Growth,Logistics,Paid Search,1815.81,249.0,5,8,1,1,44,1
+ACC-5143,2025-Q4,Starter,FinTech,Organic / SEO,218.22,99.0,13,3,4,0,99,0
+ACC-5144,2026-Q4,Enterprise,FinTech,Outbound Sales,2791.8,899.0,2,45,2,1,91,0
+ACC-5145,2025-Q4,Starter,Retail,Organic / SEO,357.19,79.0,3,3,8,0,59,1
+ACC-5146,2026-Q2,Enterprise,Retail,Partner Referral,1163.66,999.0,7,45,2,1,78,0
+ACC-5147,2026-Q3,Growth,Healthcare,Outbound Sales,1796.38,269.0,4,18,1,1,83,0
+ACC-5148,2026-Q2,Enterprise,FinTech,Outbound Sales,2818.9,899.0,7,43,2,1,59,0
+ACC-5149,2026-Q2,Growth,FinTech,Paid Search,2864.87,269.0,7,12,2,1,68,0
+ACC-5150,2026-Q3,Growth,Healthcare,Outbound Sales,1195.59,299.0,4,14,5,1,83,0
+ACC-5151,2025-Q4,Starter,FinTech,Partner Referral,417.18,79.0,13,3,2,1,64,0
+ACC-5152,2026-Q4,Starter,Logistics,Partner Referral,435.93,179.0,2,4,7,1,85,0
+ACC-5153,2025-Q3,Starter,Logistics,Paid Search,1128.67,79.0,16,5,4,1,93,0
+ACC-5154,2026-Q3,Starter,Healthcare,Organic / SEO,231.4,179.0,4,5,4,1,65,0
+ACC-5155,2026-Q3,Enterprise,Healthcare,Outbound Sales,2062.36,899.0,4,38,3,1,77,0
+ACC-5156,2026-Q3,Growth,Healthcare,Partner Referral,688.6,269.0,3,8,2,1,69,1
+ACC-5157,2026-Q2,Growth,Healthcare,Paid Search,1619.49,249.0,7,18,1,1,71,0
+ACC-5158,2026-Q4,Starter,Healthcare,Paid Search,1065.18,79.0,2,5,2,1,50,0
+ACC-5159,2025-Q3,Growth,FinTech,Paid Search,1766.89,249.0,16,18,2,1,77,0
+ACC-5160,2025-Q4,Growth,Logistics,Organic / SEO,523.34,349.0,13,12,3,1,63,0
+ACC-5161,2025-Q3,Starter,Logistics,Partner Referral,360.3,79.0,16,4,7,0,83,0
+ACC-5162,2026-Q1,Starter,Healthcare,Organic / SEO,239.89,99.0,6,2,4,0,13,1
+ACC-5163,2026-Q4,Enterprise,Retail,Paid Search,2748.01,919.0,2,52,3,1,80,0
+ACC-5164,2026-Q3,Starter,Healthcare,Organic / SEO,257.6,79.0,1,3,2,0,44,1
+ACC-5165,2026-Q1,Starter,Healthcare,Organic / SEO,340.83,79.0,10,5,2,1,69,0
+ACC-5166,2026-Q4,Starter,FinTech,Organic / SEO,395.02,129.0,1,2,1,1,22,1
+ACC-5167,2025-Q4,Starter,Logistics,Outbound Sales,1386.99,179.0,10,2,4,0,44,1
+ACC-5168,2026-Q4,Starter,Logistics,Outbound Sales,1104.76,79.0,1,2,7,0,39,1
+ACC-5169,2026-Q2,Starter,Retail,Organic / SEO,336.23,79.0,7,4,0,1,79,0
+ACC-5170,2026-Q1,Starter,Healthcare,Paid Search,1296.16,79.0,7,2,5,0,48,1
+ACC-5171,2026-Q3,Starter,FinTech,Paid Search,1104.03,99.0,3,2,5,0,40,1
+ACC-5172,2026-Q4,Starter,FinTech,Organic / SEO,545.28,79.0,2,5,2,1,89,0
+ACC-5173,2025-Q4,Growth,Retail,Outbound Sales,1582.91,269.0,13,18,3,1,74,0
+ACC-5174,2025-Q4,Starter,Retail,Paid Search,1682.8,129.0,13,4,4,1,72,0
+ACC-5175,2026-Q4,Starter,Logistics,Outbound Sales,1463.98,79.0,2,3,0,1,100,0
+ACC-5176,2026-Q4,Growth,FinTech,Paid Search,1738.46,299.0,1,7,2,1,69,1
+ACC-5177,2026-Q3,Growth,Retail,Paid Search,1748.17,249.0,2,6,4,1,28,1
+ACC-5178,2026-Q4,Growth,Retail,Paid Search,1936.86,249.0,1,8,2,1,31,1
+ACC-5179,2025-Q4,Starter,Retail,Organic / SEO,404.55,79.0,13,5,2,0,71,0
+ACC-5180,2025-Q4,Starter,Logistics,Paid Search,1314.9,79.0,8,1,2,1,45,1
+ACC-5181,2025-Q4,Enterprise,Logistics,Organic / SEO,903.23,899.0,13,54,0,1,78,0
+ACC-5182,2025-Q3,Starter,FinTech,Paid Search,928.33,79.0,16,4,1,1,55,0
+ACC-5183,2026-Q3,Starter,FinTech,Organic / SEO,269.86,129.0,1,2,3,0,58,1
+ACC-5184,2026-Q4,Growth,Retail,Partner Referral,459.75,269.0,2,11,4,1,69,0
+ACC-5185,2025-Q3,Growth,Retail,Organic / SEO,417.17,249.0,16,12,1,1,82,0
+ACC-5186,2025-Q3,Enterprise,Logistics,Paid Search,3492.91,919.0,16,52,2,1,79,0
+ACC-5187,2025-Q4,Starter,Logistics,Partner Referral,391.03,79.0,9,2,8,0,26,1
+ACC-5188,2026-Q4,Growth,FinTech,Paid Search,1634.12,249.0,2,13,1,1,72,0
+ACC-5189,2026-Q3,Starter,Logistics,Outbound Sales,1581.56,79.0,4,5,0,1,81,0
+ACC-5190,2026-Q4,Starter,FinTech,Organic / SEO,215.39,79.0,2,3,3,1,64,0
+ACC-5191,2025-Q4,Growth,Healthcare,Paid Search,1714.07,269.0,9,10,2,1,27,1
+ACC-5192,2025-Q3,Growth,Healthcare,Outbound Sales,1790.02,269.0,16,11,3,1,100,0
+ACC-5193,2025-Q3,Enterprise,FinTech,Outbound Sales,3024.31,899.0,16,48,2,1,82,0
+ACC-5194,2026-Q4,Growth,FinTech,Paid Search,1508.51,249.0,2,13,2,1,66,0
+ACC-5195,2026-Q2,Starter,Retail,Outbound Sales,1163.36,79.0,2,2,11,0,33,1
+ACC-5196,2025-Q3,Growth,Healthcare,Partner Referral,425.02,249.0,16,13,1,1,88,0
+ACC-5197,2025-Q4,Growth,Logistics,Outbound Sales,1734.34,269.0,13,12,3,1,67,0
+ACC-5198,2025-Q4,Starter,Healthcare,Outbound Sales,653.8,79.0,13,4,1,1,85,0
+ACC-5199,2025-Q3,Starter,Retail,Partner Referral,509.59,179.0,16,4,4,0,64,0
+ACC-5200,2025-Q4,Growth,Logistics,Paid Search,1670.1,249.0,13,14,4,1,74,0
+ACC-5201,2026-Q3,Starter,Retail,Paid Search,1252.42,79.0,1,2,4,1,51,1
+ACC-5202,2025-Q3,Growth,FinTech,Paid Search,1194.77,349.0,16,18,2,1,67,0
+ACC-5203,2025-Q4,Growth,Retail,Organic / SEO,500.84,249.0,13,18,3,1,59,0
+ACC-5204,2025-Q3,Starter,Logistics,Organic / SEO,387.11,79.0,11,1,4,0,24,1
+ACC-5205,2026-Q4,Starter,Healthcare,Organic / SEO,304.32,99.0,1,2,5,0,40,1
+ACC-5206,2026-Q4,Starter,Retail,Outbound Sales,839.94,99.0,2,5,4,0,75,0
+ACC-5207,2025-Q4,Starter,Logistics,Outbound Sales,1083.59,179.0,9,2,4,1,27,1
+ACC-5208,2026-Q3,Enterprise,FinTech,Organic / SEO,682.06,919.0,4,46,3,1,61,0
+ACC-5209,2026-Q4,Starter,Logistics,Partner Referral,424.26,79.0,2,5,2,1,86,0
+ACC-5210,2026-Q2,Growth,FinTech,Paid Search,1860.04,249.0,7,11,2,1,54,0
+ACC-5211,2026-Q2,Starter,Healthcare,Organic / SEO,261.17,129.0,7,5,0,1,69,0
+ACC-5212,2026-Q2,Growth,FinTech,Organic / SEO,400.31,249.0,7,15,4,0,89,0
+ACC-5213,2025-Q4,Growth,Logistics,Partner Referral,435.04,249.0,13,11,1,1,96,0
+ACC-5214,2025-Q3,Growth,Healthcare,Partner Referral,428.9,249.0,16,13,3,0,76,0
+ACC-5215,2026-Q1,Starter,Logistics,Outbound Sales,1467.14,79.0,10,4,0,1,88,0
+ACC-5216,2026-Q1,Growth,Logistics,Organic / SEO,539.57,249.0,10,16,5,0,77,0
+ACC-5217,2026-Q1,Starter,Retail,Partner Referral,377.29,129.0,10,4,2,1,95,0
+ACC-5218,2025-Q3,Starter,Healthcare,Organic / SEO,348.85,129.0,16,4,3,1,83,0
+ACC-5219,2025-Q4,Growth,Retail,Paid Search,1475.77,249.0,13,13,7,0,72,0
+ACC-5220,2025-Q4,Starter,FinTech,Organic / SEO,395.44,179.0,4,1,4,0,31,1
+ACC-5221,2026-Q4,Starter,Retail,Organic / SEO,395.26,79.0,1,3,3,1,28,1
+ACC-5222,2026-Q3,Enterprise,Healthcare,Partner Referral,1220.29,899.0,4,53,0,1,65,0
+ACC-5223,2026-Q3,Enterprise,FinTech,Paid Search,3774.84,899.0,4,50,1,1,73,0
+ACC-5224,2025-Q4,Enterprise,FinTech,Organic / SEO,751.18,899.0,13,53,2,1,84,0
+ACC-5225,2025-Q4,Enterprise,Logistics,Organic / SEO,912.23,899.0,13,40,0,1,76,0
+ACC-5226,2026-Q1,Starter,Logistics,Outbound Sales,919.27,79.0,10,4,4,0,51,0
+ACC-5227,2026-Q3,Starter,Retail,Outbound Sales,1115.99,79.0,3,3,13,0,51,1
+ACC-5228,2026-Q2,Starter,FinTech,Partner Referral,325.21,79.0,7,4,1,1,75,0
+ACC-5229,2026-Q2,Starter,Retail,Organic / SEO,252.51,79.0,5,2,5,0,38,1
+ACC-5230,2026-Q3,Growth,FinTech,Paid Search,1598.74,249.0,4,16,3,1,52,0
+ACC-5231,2025-Q3,Starter,Healthcare,Paid Search,1074.14,99.0,11,3,6,0,39,1
+ACC-5232,2025-Q4,Starter,Retail,Partner Referral,652.64,79.0,9,2,6,0,43,1
+ACC-5233,2026-Q2,Starter,FinTech,Paid Search,1660.75,79.0,4,2,2,0,37,1
+ACC-5234,2026-Q1,Growth,Healthcare,Outbound Sales,1687.89,249.0,10,19,2,1,80,0
+ACC-5235,2026-Q2,Starter,Retail,Paid Search,891.04,129.0,7,5,2,1,73,0
+ACC-5236,2025-Q3,Enterprise,FinTech,Paid Search,2824.65,899.0,13,27,4,0,29,1
+ACC-5237,2026-Q2,Starter,Retail,Outbound Sales,816.57,79.0,7,5,3,0,74,0
+ACC-5238,2026-Q2,Growth,FinTech,Partner Referral,697.55,249.0,7,11,6,1,85,0
+ACC-5239,2026-Q3,Enterprise,FinTech,Organic / SEO,784.66,919.0,4,50,4,1,71,0
+ACC-5240,2026-Q2,Starter,Healthcare,Partner Referral,663.7,129.0,7,5,3,0,79,0
+ACC-5241,2025-Q4,Enterprise,FinTech,Organic / SEO,668.58,899.0,13,49,5,1,68,0
+ACC-5242,2026-Q3,Enterprise,Logistics,Organic / SEO,636.49,899.0,4,32,3,1,79,0
+ACC-5243,2026-Q2,Enterprise,FinTech,Paid Search,2813.04,899.0,7,44,2,1,77,0
+ACC-5244,2026-Q2,Starter,Retail,Outbound Sales,917.26,79.0,6,2,2,1,19,1
+ACC-5245,2026-Q1,Growth,Logistics,Paid Search,1228.97,269.0,10,11,1,1,68,0
+ACC-5246,2026-Q1,Enterprise,FinTech,Partner Referral,1001.2,899.0,10,38,4,0,71,0
+ACC-5247,2026-Q3,Enterprise,Logistics,Organic / SEO,778.64,899.0,2,28,3,1,41,1
+ACC-5248,2025-Q3,Growth,Healthcare,Organic / SEO,447.77,249.0,16,16,1,1,71,0
+ACC-5249,2026-Q4,Growth,Retail,Organic / SEO,491.99,249.0,1,9,4,0,43,1
+ACC-5250,2025-Q4,Starter,FinTech,Outbound Sales,379.57,79.0,13,4,3,1,80,0
+ACC-5251,2025-Q4,Growth,Healthcare,Organic / SEO,576.28,249.0,13,14,1,1,100,0
+ACC-5252,2026-Q3,Starter,Logistics,Outbound Sales,1147.81,99.0,3,2,4,0,40,1
+ACC-5253,2026-Q3,Starter,Healthcare,Outbound Sales,150.0,99.0,2,2,4,0,13,1
+ACC-5254,2026-Q4,Starter,Healthcare,Paid Search,1411.71,79.0,2,2,5,0,62,1
+ACC-5255,2026-Q1,Growth,FinTech,Outbound Sales,1772.16,249.0,10,13,1,1,70,0
+ACC-5256,2026-Q1,Enterprise,Healthcare,Paid Search,2811.61,899.0,10,55,1,1,80,0
+ACC-5257,2026-Q3,Growth,Healthcare,Organic / SEO,469.14,249.0,4,12,1,1,85,0
+ACC-5258,2026-Q1,Growth,Healthcare,Partner Referral,716.45,299.0,10,15,2,1,44,0
+ACC-5259,2026-Q3,Starter,Healthcare,Partner Referral,573.48,129.0,2,2,5,0,27,1
+ACC-5260,2026-Q2,Growth,Healthcare,Partner Referral,590.34,249.0,7,14,7,0,81,0
+ACC-5261,2026-Q4,Enterprise,Healthcare,Organic / SEO,772.09,999.0,2,40,0,1,77,0
+ACC-5262,2025-Q4,Starter,Retail,Outbound Sales,928.33,129.0,3,1,1,1,56,1
+ACC-5263,2026-Q4,Starter,Retail,Organic / SEO,285.45,79.0,2,3,1,1,71,0
+ACC-5264,2026-Q1,Growth,FinTech,Organic / SEO,472.06,249.0,10,13,1,1,54,0
+ACC-5265,2025-Q3,Growth,Retail,Paid Search,1652.23,299.0,10,7,4,0,46,1
+ACC-5266,2026-Q1,Growth,Healthcare,Partner Referral,670.01,249.0,6,10,2,1,56,1
+ACC-5267,2026-Q2,Growth,Logistics,Organic / SEO,410.02,269.0,7,15,0,1,68,0
+ACC-5268,2026-Q1,Starter,FinTech,Paid Search,1519.59,79.0,10,5,2,1,63,0
+ACC-5269,2026-Q1,Enterprise,FinTech,Paid Search,2788.18,899.0,10,53,0,1,73,0
+ACC-5270,2026-Q3,Growth,Retail,Partner Referral,560.85,249.0,4,16,2,1,73,0
+ACC-5271,2026-Q2,Enterprise,Healthcare,Paid Search,3317.87,919.0,7,54,5,1,95,0
+ACC-5272,2026-Q1,Starter,Healthcare,Organic / SEO,387.62,79.0,6,2,6,0,38,1
+ACC-5273,2026-Q2,Starter,FinTech,Organic / SEO,231.65,79.0,2,2,4,0,32,1
+ACC-5274,2025-Q4,Starter,Healthcare,Outbound Sales,1266.41,79.0,13,4,3,1,96,0
+ACC-5275,2026-Q2,Starter,FinTech,Organic / SEO,402.97,79.0,7,4,4,1,77,0
+ACC-5276,2025-Q4,Enterprise,Logistics,Outbound Sales,2837.79,919.0,13,36,1,1,82,0
+ACC-5277,2026-Q4,Growth,Logistics,Paid Search,1376.76,249.0,2,9,2,1,52,1
+ACC-5278,2025-Q3,Starter,Healthcare,Outbound Sales,1241.99,79.0,8,1,6,0,27,1
+ACC-5279,2026-Q4,Starter,FinTech,Partner Referral,457.49,79.0,1,2,7,0,40,1
+ACC-5280,2026-Q1,Enterprise,Retail,Partner Referral,986.81,949.0,10,45,3,1,68,0
+ACC-5281,2025-Q4,Enterprise,Retail,Partner Referral,1183.23,899.0,13,41,1,1,61,0
+ACC-5282,2026-Q2,Growth,Healthcare,Partner Referral,661.46,249.0,4,5,1,0,38,1
+ACC-5283,2026-Q1,Starter,Retail,Organic / SEO,365.0,79.0,10,4,4,1,78,0
+ACC-5284,2026-Q4,Enterprise,Retail,Outbound Sales,2930.68,899.0,2,32,4,1,71,0
+ACC-5285,2025-Q3,Growth,FinTech,Paid Search,1189.39,249.0,16,18,2,0,85,0
+ACC-5286,2026-Q1,Enterprise,Healthcare,Organic / SEO,739.4,899.0,10,47,1,1,74,0
+ACC-5287,2026-Q1,Enterprise,Logistics,Organic / SEO,698.96,899.0,10,48,0,1,50,0
+ACC-5288,2026-Q2,Enterprise,Logistics,Partner Referral,1293.1,919.0,7,48,2,1,90,0
+ACC-5289,2025-Q3,Enterprise,Healthcare,Paid Search,3640.55,899.0,16,54,1,1,74,0
+ACC-5290,2025-Q4,Starter,FinTech,Outbound Sales,1071.36,129.0,9,1,5,0,41,1
+ACC-5291,2026-Q2,Starter,Healthcare,Organic / SEO,378.31,79.0,6,2,10,0,62,1
+ACC-5292,2026-Q4,Starter,FinTech,Partner Referral,594.24,99.0,1,2,7,0,37,1
+ACC-5293,2026-Q3,Growth,FinTech,Partner Referral,640.7,249.0,4,11,1,0,95,0
+ACC-5294,2026-Q1,Enterprise,Retail,Partner Referral,969.12,899.0,3,23,7,1,5,1
+ACC-5295,2026-Q4,Starter,Healthcare,Partner Referral,428.66,79.0,2,5,4,1,68,0
+ACC-5296,2026-Q1,Growth,Retail,Partner Referral,885.81,249.0,10,11,4,1,91,0
+ACC-5297,2026-Q2,Growth,Healthcare,Paid Search,2053.07,249.0,7,16,1,1,47,0
+ACC-5298,2026-Q3,Starter,Retail,Partner Referral,528.77,129.0,4,5,1,1,76,0
+ACC-5299,2025-Q3,Starter,Healthcare,Outbound Sales,1262.28,79.0,13,1,2,0,28,1
+ACC-5300,2026-Q2,Starter,FinTech,Partner Referral,498.48,179.0,7,4,2,1,85,0
+ACC-5301,2026-Q3,Starter,FinTech,Outbound Sales,838.06,79.0,4,4,2,1,65,0
+ACC-5302,2026-Q4,Enterprise,Logistics,Paid Search,3408.56,919.0,2,21,2,0,40,1
+ACC-5303,2026-Q3,Starter,Retail,Partner Referral,428.02,79.0,2,2,7,0,62,1
+ACC-5304,2025-Q3,Growth,Healthcare,Partner Referral,491.93,249.0,16,15,0,1,70,0
+ACC-5305,2026-Q4,Enterprise,Healthcare,Organic / SEO,742.95,899.0,2,47,2,1,63,0
+ACC-5306,2026-Q3,Starter,Healthcare,Organic / SEO,325.43,129.0,4,4,6,1,76,0
+ACC-5307,2026-Q3,Starter,Retail,Paid Search,1080.6,79.0,3,3,6,1,39,1
+ACC-5308,2026-Q3,Growth,Healthcare,Organic / SEO,549.71,299.0,2,9,3,0,30,1
+ACC-5309,2026-Q1,Starter,Retail,Partner Referral,347.03,99.0,10,4,6,0,76,0
+ACC-5310,2026-Q4,Growth,Retail,Outbound Sales,960.66,249.0,1,9,6,0,65,1
+ACC-5311,2026-Q2,Growth,Logistics,Outbound Sales,1370.51,269.0,7,11,3,1,69,0
+ACC-5312,2025-Q4,Starter,Healthcare,Organic / SEO,184.84,179.0,4,2,5,0,46,1
+ACC-5313,2026-Q2,Growth,FinTech,Organic / SEO,325.49,249.0,7,17,1,1,69,0
+ACC-5314,2025-Q3,Starter,FinTech,Paid Search,1832.1,129.0,16,5,3,1,77,0
+ACC-5315,2025-Q4,Growth,Logistics,Organic / SEO,498.74,269.0,11,6,4,0,44,1
+ACC-5316,2026-Q2,Enterprise,Healthcare,Paid Search,3055.45,949.0,7,46,1,1,84,0
+ACC-5317,2025-Q4,Growth,Healthcare,Paid Search,1388.48,269.0,13,15,3,0,78,0
+ACC-5318,2026-Q1,Enterprise,Retail,Outbound Sales,3009.53,899.0,10,53,1,1,60,0
+ACC-5319,2026-Q2,Starter,Healthcare,Paid Search,1077.88,79.0,7,5,1,1,80,0
+ACC-5320,2026-Q4,Growth,Logistics,Organic / SEO,412.05,249.0,2,11,1,1,71,0
+ACC-5321,2026-Q1,Enterprise,FinTech,Organic / SEO,832.94,999.0,3,22,1,1,53,1
+ACC-5322,2025-Q3,Enterprise,Retail,Organic / SEO,723.43,899.0,16,40,1,1,85,0
+ACC-5323,2025-Q3,Growth,Logistics,Organic / SEO,439.65,249.0,11,10,4,0,58,1
+ACC-5324,2026-Q3,Starter,Healthcare,Partner Referral,306.11,79.0,3,3,9,0,79,1
+ACC-5325,2026-Q1,Starter,Retail,Organic / SEO,228.18,179.0,5,2,5,0,51,1
+ACC-5326,2026-Q3,Starter,Logistics,Partner Referral,505.04,79.0,4,5,4,1,78,0
+ACC-5327,2026-Q2,Growth,Logistics,Outbound Sales,1395.71,249.0,7,11,3,1,86,0
+ACC-5328,2026-Q3,Starter,Retail,Partner Referral,577.61,99.0,4,3,2,1,78,0
+ACC-5329,2026-Q1,Starter,Logistics,Paid Search,1183.9,79.0,3,1,4,0,41,1
+ACC-5330,2026-Q3,Enterprise,FinTech,Outbound Sales,2676.28,949.0,4,45,1,1,65,0
+ACC-5331,2026-Q4,Growth,Logistics,Organic / SEO,565.27,269.0,2,13,1,1,60,0
+ACC-5332,2026-Q3,Growth,FinTech,Paid Search,2005.86,249.0,4,16,3,1,76,0
+ACC-5333,2026-Q4,Starter,FinTech,Organic / SEO,293.19,79.0,2,5,1,1,81,0
+ACC-5334,2026-Q2,Starter,FinTech,Outbound Sales,1147.05,79.0,7,3,4,1,85,0
+ACC-5335,2026-Q3,Starter,Healthcare,Paid Search,1016.14,79.0,3,2,9,0,64,1
+ACC-5336,2025-Q3,Growth,Retail,Organic / SEO,360.96,349.0,16,18,9,1,85,0
+ACC-5337,2026-Q4,Starter,FinTech,Partner Referral,302.12,79.0,2,3,1,1,79,0
+ACC-5338,2025-Q4,Growth,Healthcare,Partner Referral,533.12,349.0,13,12,4,0,68,0
+ACC-5339,2025-Q3,Starter,Retail,Paid Search,1171.67,79.0,7,3,3,0,51,1
+ACC-5340,2025-Q3,Starter,FinTech,Paid Search,1270.14,79.0,13,1,3,0,30,1
+ACC-5341,2026-Q3,Enterprise,Retail,Organic / SEO,860.39,899.0,4,50,5,1,78,0
+ACC-5342,2026-Q3,Enterprise,Retail,Paid Search,2592.12,899.0,2,28,1,1,39,1
+ACC-5343,2026-Q4,Growth,FinTech,Paid Search,2138.45,249.0,2,14,4,0,74,0
+ACC-5344,2026-Q2,Growth,Retail,Outbound Sales,1550.3,299.0,7,17,4,1,83,0
+ACC-5345,2026-Q1,Growth,Retail,Paid Search,1590.11,249.0,10,19,1,1,83,0
+ACC-5346,2026-Q1,Growth,Healthcare,Paid Search,2108.39,299.0,3,9,6,0,46,1
+ACC-5347,2025-Q4,Growth,Retail,Organic / SEO,509.65,249.0,13,13,3,1,81,0
+ACC-5348,2026-Q4,Growth,Healthcare,Outbound Sales,1342.03,249.0,2,12,1,1,85,0
+ACC-5349,2026-Q1,Starter,Healthcare,Paid Search,1423.63,79.0,10,4,2,1,81,0
+ACC-5350,2025-Q3,Enterprise,Healthcare,Outbound Sales,2625.45,899.0,16,42,1,1,79,0
+ACC-5351,2025-Q4,Growth,Logistics,Organic / SEO,516.06,249.0,6,9,2,1,47,1
+ACC-5352,2026-Q1,Starter,Healthcare,Paid Search,1131.78,79.0,8,2,3,0,16,1
+ACC-5353,2026-Q1,Starter,FinTech,Outbound Sales,1253.81,79.0,10,4,3,1,59,0
+ACC-5354,2026-Q2,Starter,Logistics,Partner Referral,416.07,79.0,7,5,4,1,82,0
+ACC-5355,2026-Q2,Growth,Retail,Organic / SEO,513.72,249.0,7,11,3,1,75,0
+ACC-5356,2026-Q2,Starter,Retail,Outbound Sales,1311.3,79.0,4,3,4,0,79,1
+ACC-5357,2026-Q3,Starter,Healthcare,Paid Search,902.35,79.0,2,3,2,1,54,1
+ACC-5358,2026-Q1,Enterprise,FinTech,Organic / SEO,789.3,899.0,10,36,2,1,92,0
+ACC-5359,2026-Q3,Growth,Logistics,Outbound Sales,1745.99,249.0,4,17,0,1,72,0
+ACC-5360,2025-Q4,Enterprise,Retail,Paid Search,3330.04,919.0,11,23,9,0,46,1
+ACC-5361,2026-Q1,Growth,Healthcare,Organic / SEO,476.46,249.0,10,18,0,1,68,0
+ACC-5362,2025-Q3,Enterprise,Retail,Outbound Sales,2474.77,899.0,16,39,3,1,65,0
+ACC-5363,2026-Q1,Growth,FinTech,Outbound Sales,1484.29,269.0,10,12,1,1,67,0
+ACC-5364,2026-Q1,Starter,Healthcare,Paid Search,1353.74,99.0,6,1,4,0,58,1
+ACC-5365,2026-Q1,Starter,Logistics,Outbound Sales,1475.9,79.0,3,1,3,0,46,1
+ACC-5366,2025-Q4,Starter,Healthcare,Paid Search,1144.3,179.0,13,3,2,0,71,0
+ACC-5367,2026-Q1,Starter,Retail,Partner Referral,150.0,179.0,10,5,0,1,70,0
+ACC-5368,2026-Q1,Starter,FinTech,Organic / SEO,272.64,79.0,10,5,1,1,76,0
+ACC-5369,2026-Q4,Enterprise,Healthcare,Paid Search,3071.08,899.0,2,48,2,1,91,0
+ACC-5370,2026-Q3,Starter,Healthcare,Paid Search,1917.19,79.0,2,2,6,0,22,1
+ACC-5371,2026-Q2,Growth,Retail,Organic / SEO,369.89,269.0,7,12,1,1,77,0
+ACC-5372,2025-Q4,Starter,FinTech,Partner Referral,372.12,79.0,4,1,7,0,5,1
+ACC-5373,2026-Q2,Growth,FinTech,Organic / SEO,551.9,299.0,7,11,7,0,54,0
+ACC-5374,2025-Q3,Starter,Healthcare,Paid Search,1527.39,79.0,16,5,3,1,77,0
+ACC-5375,2026-Q4,Starter,Logistics,Paid Search,1327.28,79.0,2,4,5,0,87,0
+ACC-5376,2025-Q4,Growth,Healthcare,Paid Search,1210.22,249.0,5,5,1,0,29,1
+ACC-5377,2026-Q3,Starter,Retail,Outbound Sales,1437.92,179.0,4,3,3,1,88,0
+ACC-5378,2026-Q2,Growth,Healthcare,Outbound Sales,1096.26,249.0,7,17,3,1,67,0
+ACC-5379,2025-Q4,Enterprise,Retail,Outbound Sales,2527.44,899.0,13,52,2,1,72,0
+ACC-5380,2026-Q1,Growth,Healthcare,Paid Search,1536.15,249.0,8,4,1,0,23,1
+ACC-5381,2026-Q4,Growth,Retail,Outbound Sales,1910.61,349.0,2,4,6,1,16,1
+ACC-5382,2026-Q3,Starter,Healthcare,Paid Search,592.26,79.0,3,2,2,1,42,1
+ACC-5383,2026-Q4,Growth,Logistics,Paid Search,1944.45,349.0,2,14,6,0,76,0
+ACC-5384,2026-Q2,Growth,Retail,Organic / SEO,413.39,249.0,7,16,7,0,70,0
+ACC-5385,2025-Q4,Starter,FinTech,Partner Referral,551.23,79.0,8,1,6,0,20,1
+ACC-5386,2026-Q1,Starter,Healthcare,Outbound Sales,1314.06,79.0,10,4,3,1,73,0
+ACC-5387,2026-Q3,Starter,Retail,Paid Search,1560.92,79.0,1,2,3,0,53,1
+ACC-5388,2026-Q4,Enterprise,Retail,Organic / SEO,808.06,899.0,2,34,1,0,96,0
+ACC-5389,2026-Q3,Growth,Logistics,Organic / SEO,368.7,349.0,4,14,0,1,67,0
+ACC-5390,2026-Q4,Starter,Logistics,Partner Referral,488.0,179.0,2,5,3,1,62,0
+ACC-5391,2026-Q2,Starter,Retail,Paid Search,1571.97,79.0,7,5,7,1,85,0
+ACC-5392,2025-Q4,Growth,Retail,Outbound Sales,1869.36,249.0,13,14,5,1,70,0
+ACC-5393,2026-Q2,Enterprise,Retail,Partner Referral,1185.34,999.0,7,40,2,1,88,0
+ACC-5394,2026-Q2,Starter,Healthcare,Organic / SEO,327.73,99.0,7,4,4,1,89,0
+ACC-5395,2025-Q3,Growth,Logistics,Organic / SEO,464.96,269.0,16,11,5,0,89,0
+ACC-5396,2026-Q2,Growth,FinTech,Paid Search,1468.89,249.0,5,8,3,1,42,1
+ACC-5397,2026-Q1,Enterprise,FinTech,Paid Search,2828.36,899.0,10,47,1,1,54,0
+ACC-5398,2026-Q4,Growth,FinTech,Outbound Sales,1872.96,299.0,2,8,6,1,52,1
+ACC-5399,2026-Q4,Starter,Retail,Organic / SEO,210.47,179.0,1,2,4,0,53,1
+ACC-5400,2026-Q4,Growth,Logistics,Partner Referral,606.14,299.0,1,4,5,0,60,1
+ACC-5401,2026-Q2,Starter,Logistics,Organic / SEO,400.21,79.0,5,2,5,0,49,1
+ACC-5402,2026-Q3,Enterprise,Healthcare,Paid Search,2760.2,899.0,4,55,1,1,70,0
+ACC-5403,2026-Q4,Starter,Retail,Organic / SEO,272.46,129.0,2,2,5,0,42,1
+ACC-5404,2026-Q2,Starter,Retail,Paid Search,1610.6,79.0,4,3,5,0,45,1
+ACC-5405,2025-Q3,Starter,Healthcare,Paid Search,1100.43,79.0,7,2,7,0,30,1
+ACC-5406,2025-Q4,Growth,Healthcare,Paid Search,1567.84,299.0,10,8,3,0,54,1
+ACC-5407,2025-Q4,Starter,Healthcare,Partner Referral,505.06,79.0,6,3,6,0,56,1
+ACC-5408,2026-Q1,Starter,FinTech,Paid Search,1587.76,129.0,3,1,6,0,33,1
+ACC-5409,2026-Q3,Growth,Logistics,Paid Search,2221.62,249.0,4,19,4,1,73,0
+ACC-5410,2026-Q3,Growth,Retail,Partner Referral,456.97,249.0,4,15,9,0,74,0
+ACC-5411,2026-Q2,Starter,FinTech,Outbound Sales,573.74,129.0,2,2,4,1,24,1
+ACC-5412,2025-Q3,Starter,Retail,Outbound Sales,809.21,79.0,16,5,2,1,68,0
+ACC-5413,2026-Q3,Starter,Logistics,Partner Referral,525.6,129.0,4,5,2,1,73,0
+ACC-5414,2026-Q2,Starter,Logistics,Partner Referral,385.59,99.0,7,4,5,0,77,0
+ACC-5415,2026-Q2,Starter,Healthcare,Paid Search,1331.86,79.0,7,3,1,1,64,0
+ACC-5416,2025-Q3,Growth,Logistics,Paid Search,1761.29,249.0,13,10,2,1,37,1
+ACC-5417,2026-Q4,Growth,Retail,Paid Search,1486.74,249.0,1,5,6,0,48,1
+ACC-5418,2026-Q4,Enterprise,Healthcare,Partner Referral,910.47,919.0,2,53,4,1,72,0
+ACC-5419,2025-Q3,Starter,FinTech,Paid Search,1166.7,79.0,10,1,1,1,53,1
+ACC-5420,2025-Q4,Starter,Healthcare,Outbound Sales,930.9,179.0,13,4,3,1,67,0
+ACC-5421,2026-Q1,Growth,Retail,Outbound Sales,1673.55,269.0,6,5,10,0,56,1
+ACC-5422,2026-Q3,Starter,Healthcare,Outbound Sales,1034.97,79.0,2,2,5,0,35,1
+ACC-5423,2026-Q4,Starter,Healthcare,Partner Referral,514.41,99.0,1,3,3,1,74,1
+ACC-5424,2025-Q3,Starter,Logistics,Paid Search,844.13,179.0,5,2,3,1,30,1
+ACC-5425,2025-Q4,Growth,Retail,Organic / SEO,495.3,349.0,13,14,6,0,83,0
+ACC-5426,2025-Q3,Growth,Retail,Partner Referral,648.9,349.0,16,11,4,1,71,0
+ACC-5427,2026-Q1,Starter,FinTech,Partner Referral,424.27,79.0,10,4,3,1,78,0
+ACC-5428,2025-Q4,Starter,Healthcare,Outbound Sales,1151.56,79.0,9,1,3,0,7,1
+ACC-5429,2026-Q2,Starter,FinTech,Paid Search,1424.28,79.0,7,3,7,0,74,0
+ACC-5430,2026-Q3,Starter,FinTech,Outbound Sales,1076.97,179.0,4,4,2,1,85,0
+ACC-5431,2026-Q2,Starter,FinTech,Paid Search,1651.27,79.0,4,2,7,0,61,1
+ACC-5432,2025-Q3,Enterprise,Healthcare,Organic / SEO,746.05,899.0,16,34,2,1,80,0
+ACC-5433,2025-Q3,Starter,Healthcare,Partner Referral,547.91,79.0,16,3,0,1,83,0
+ACC-5434,2026-Q2,Enterprise,Healthcare,Paid Search,2987.29,899.0,3,12,6,0,36,1
+ACC-5435,2026-Q3,Growth,Retail,Paid Search,1850.73,249.0,2,4,6,1,12,1
+ACC-5436,2025-Q4,Starter,Retail,Paid Search,759.99,79.0,8,1,6,0,51,1
+ACC-5437,2026-Q3,Enterprise,Retail,Organic / SEO,671.42,899.0,3,13,4,1,37,1
+ACC-5438,2026-Q2,Growth,Retail,Organic / SEO,476.61,249.0,7,14,3,1,88,0
+ACC-5439,2026-Q2,Starter,Healthcare,Organic / SEO,272.92,79.0,5,1,6,0,37,1
+ACC-5440,2026-Q3,Starter,FinTech,Partner Referral,353.89,79.0,4,5,3,1,81,0
+ACC-5441,2026-Q2,Starter,Healthcare,Paid Search,478.31,179.0,4,3,9,0,58,1
+ACC-5442,2026-Q4,Starter,Retail,Organic / SEO,552.2,79.0,1,1,5,0,23,1
+ACC-5443,2026-Q2,Starter,FinTech,Partner Referral,291.98,99.0,7,5,4,1,51,0
+ACC-5444,2025-Q4,Starter,FinTech,Partner Referral,450.99,129.0,13,3,3,1,53,0
+ACC-5445,2025-Q3,Growth,FinTech,Partner Referral,734.02,249.0,7,4,9,0,53,1
+ACC-5446,2025-Q3,Growth,Retail,Organic / SEO,536.18,249.0,16,12,4,0,68,0
+ACC-5447,2026-Q4,Growth,Healthcare,Paid Search,1367.98,269.0,2,12,2,1,66,0
+ACC-5448,2026-Q4,Growth,FinTech,Paid Search,1533.19,299.0,1,4,0,1,61,1
+ACC-5449,2026-Q4,Starter,Retail,Outbound Sales,1214.33,99.0,2,4,3,0,93,0
+ACC-5450,2025-Q3,Growth,FinTech,Paid Search,1897.07,249.0,7,8,5,0,53,1
+ACC-5451,2026-Q3,Starter,Retail,Outbound Sales,827.77,79.0,2,1,1,0,44,1
+ACC-5452,2026-Q3,Starter,Retail,Paid Search,1077.71,79.0,4,5,4,1,82,0
+ACC-5453,2026-Q3,Starter,Retail,Organic / SEO,321.79,79.0,3,2,7,0,40,1
+ACC-5454,2026-Q1,Growth,Retail,Paid Search,2004.24,249.0,10,11,1,1,88,0
+ACC-5455,2025-Q3,Starter,Retail,Outbound Sales,700.34,99.0,16,4,6,1,56,0
+ACC-5456,2026-Q2,Growth,Retail,Outbound Sales,1579.1,249.0,2,6,4,0,44,1
+ACC-5457,2026-Q2,Starter,Healthcare,Paid Search,1360.42,129.0,2,1,6,0,37,1
+ACC-5458,2026-Q4,Growth,FinTech,Paid Search,2185.7,269.0,2,18,4,0,77,0
+ACC-5459,2026-Q3,Starter,Healthcare,Organic / SEO,363.31,79.0,2,3,10,0,41,1
+ACC-5460,2026-Q2,Starter,Logistics,Organic / SEO,567.24,79.0,7,5,4,1,75,0
+ACC-5461,2026-Q4,Starter,Retail,Outbound Sales,803.49,99.0,1,3,3,0,25,1
+ACC-5462,2026-Q2,Starter,Logistics,Paid Search,1272.95,179.0,3,2,6,0,44,1
+ACC-5463,2025-Q3,Growth,Healthcare,Partner Referral,557.35,269.0,16,19,4,0,58,0
+ACC-5464,2026-Q1,Enterprise,Healthcare,Partner Referral,1061.7,899.0,10,40,3,1,70,0
+ACC-5465,2025-Q4,Enterprise,Retail,Outbound Sales,2811.89,899.0,13,32,4,1,100,0
+ACC-5466,2026-Q1,Starter,Healthcare,Outbound Sales,1142.95,99.0,10,4,2,0,70,0
+ACC-5467,2026-Q1,Starter,Healthcare,Outbound Sales,894.36,79.0,10,4,0,1,88,0
+ACC-5468,2025-Q3,Starter,FinTech,Organic / SEO,373.22,79.0,16,4,2,1,81,0
+ACC-5469,2026-Q1,Starter,Retail,Organic / SEO,215.15,99.0,10,4,2,1,81,0
+ACC-5470,2026-Q1,Starter,Retail,Outbound Sales,1422.35,99.0,6,1,6,0,54,1
+ACC-5471,2025-Q4,Enterprise,Logistics,Paid Search,3069.67,899.0,13,35,2,1,82,0
+ACC-5472,2026-Q3,Starter,Logistics,Organic / SEO,290.3,79.0,4,4,2,1,92,0
+ACC-5473,2025-Q4,Enterprise,Retail,Paid Search,3031.95,999.0,13,35,5,1,79,0
+ACC-5474,2026-Q2,Growth,FinTech,Partner Referral,582.65,349.0,7,13,1,1,80,0
+ACC-5475,2026-Q4,Starter,Retail,Organic / SEO,258.79,79.0,1,2,9,0,41,1
+ACC-5476,2026-Q2,Starter,Logistics,Organic / SEO,169.21,79.0,4,2,2,1,40,1
+ACC-5477,2026-Q4,Growth,Logistics,Organic / SEO,475.76,249.0,2,13,2,1,72,0
+ACC-5478,2026-Q4,Growth,Healthcare,Paid Search,1812.38,299.0,1,7,3,1,39,1
+ACC-5479,2025-Q3,Starter,Retail,Paid Search,1814.26,129.0,16,5,3,0,84,0
+ACC-5480,2025-Q3,Growth,FinTech,Partner Referral,522.18,249.0,16,17,1,1,75,0
+ACC-5481,2026-Q2,Starter,Retail,Organic / SEO,268.66,99.0,3,3,4,0,60,1
+ACC-5482,2026-Q1,Growth,FinTech,Paid Search,1820.55,249.0,10,14,1,1,67,0
+ACC-5483,2025-Q3,Starter,Logistics,Outbound Sales,973.0,79.0,9,3,7,0,19,1
+ACC-5484,2025-Q3,Growth,Logistics,Paid Search,2248.02,249.0,16,13,1,1,98,0
+ACC-5485,2025-Q4,Starter,Retail,Organic / SEO,186.53,79.0,13,4,2,1,72,0
+ACC-5486,2026-Q3,Growth,Healthcare,Partner Referral,473.76,299.0,4,11,0,1,64,0
+ACC-5487,2026-Q1,Growth,Logistics,Partner Referral,596.64,299.0,10,17,1,1,77,0
+ACC-5488,2026-Q3,Starter,FinTech,Partner Referral,489.81,79.0,2,1,5,0,43,1
+ACC-5489,2026-Q3,Starter,Retail,Paid Search,1056.77,79.0,2,2,2,1,59,1
+ACC-5490,2026-Q4,Growth,Logistics,Paid Search,1287.25,249.0,2,11,3,1,83,0
+ACC-5491,2026-Q1,Enterprise,Retail,Partner Referral,1109.25,899.0,10,43,3,1,100,0
+ACC-5492,2026-Q1,Growth,FinTech,Organic / SEO,415.25,249.0,6,6,8,0,61,1
+ACC-5493,2026-Q3,Starter,Logistics,Paid Search,1008.31,99.0,2,2,4,0,33,1
+ACC-5494,2026-Q1,Growth,Logistics,Organic / SEO,502.5,269.0,6,10,2,1,41,1
+ACC-5495,2026-Q2,Growth,Healthcare,Organic / SEO,420.55,299.0,6,5,5,0,61,1
+ACC-5496,2026-Q4,Growth,Retail,Organic / SEO,327.99,249.0,2,15,6,1,88,0
+ACC-5497,2025-Q3,Starter,Healthcare,Organic / SEO,323.31,99.0,7,3,4,0,45,1
+ACC-5498,2026-Q1,Growth,Retail,Organic / SEO,439.22,269.0,10,18,2,1,77,0
+ACC-5499,2026-Q4,Enterprise,Healthcare,Outbound Sales,2950.79,899.0,2,43,3,1,74,0
+ACC-5500,2026-Q3,Starter,Healthcare,Outbound Sales,893.3,79.0,4,5,4,1,79,0
+ACC-5501,2026-Q3,Starter,Healthcare,Outbound Sales,997.22,79.0,2,2,6,0,70,1
+ACC-5502,2026-Q3,Starter,FinTech,Paid Search,871.83,129.0,2,3,3,1,71,1
+ACC-5503,2026-Q3,Growth,FinTech,Partner Referral,622.96,269.0,4,18,6,0,70,0
+ACC-5504,2026-Q4,Growth,Retail,Paid Search,1545.57,249.0,2,17,4,1,89,0
+ACC-5505,2025-Q3,Growth,Healthcare,Partner Referral,734.96,269.0,16,19,5,0,72,0
+ACC-5506,2026-Q1,Starter,Healthcare,Paid Search,1285.2,79.0,3,1,8,0,33,1
+ACC-5507,2025-Q4,Enterprise,Logistics,Organic / SEO,823.91,899.0,13,33,0,1,82,0
+ACC-5508,2026-Q2,Starter,Healthcare,Paid Search,987.63,99.0,5,2,2,0,5,1
+ACC-5509,2026-Q3,Starter,Logistics,Outbound Sales,833.95,79.0,3,1,5,0,45,1
+ACC-5510,2026-Q4,Enterprise,Logistics,Organic / SEO,847.04,899.0,2,34,1,1,67,0
+ACC-5511,2026-Q3,Enterprise,Retail,Outbound Sales,3067.89,999.0,1,25,5,0,57,1
+ACC-5512,2025-Q4,Growth,Healthcare,Partner Referral,567.78,249.0,13,14,1,1,60,0
+ACC-5513,2025-Q4,Growth,Healthcare,Paid Search,2031.31,249.0,13,17,1,1,80,0
+ACC-5514,2026-Q1,Starter,FinTech,Organic / SEO,221.36,79.0,6,3,6,0,35,1
+ACC-5515,2026-Q4,Growth,Retail,Outbound Sales,1656.14,249.0,1,5,5,0,42,1
+ACC-5516,2025-Q3,Starter,Healthcare,Partner Referral,548.62,79.0,16,5,6,0,67,0
+ACC-5517,2026-Q1,Starter,FinTech,Paid Search,1620.87,99.0,5,1,4,1,30,1
+ACC-5518,2026-Q4,Starter,Retail,Paid Search,1170.99,79.0,1,1,5,0,58,1
+ACC-5519,2026-Q2,Enterprise,Logistics,Organic / SEO,944.49,899.0,7,46,1,1,94,0
+ACC-5520,2026-Q4,Starter,Healthcare,Organic / SEO,307.59,179.0,2,3,3,1,83,0
+ACC-5521,2026-Q2,Enterprise,Retail,Organic / SEO,720.19,919.0,7,39,2,1,79,0
+ACC-5522,2026-Q4,Growth,Healthcare,Partner Referral,624.85,269.0,2,17,1,1,71,0
+ACC-5523,2025-Q4,Growth,Logistics,Organic / SEO,315.77,249.0,13,14,3,1,84,0
+ACC-5524,2025-Q3,Starter,Retail,Partner Referral,448.48,79.0,16,3,4,1,64,0
+ACC-5525,2026-Q3,Enterprise,Healthcare,Partner Referral,988.98,999.0,4,50,3,1,87,0
+ACC-5526,2026-Q2,Starter,FinTech,Outbound Sales,1042.26,79.0,4,3,4,0,65,1
+ACC-5527,2026-Q2,Growth,Logistics,Partner Referral,601.08,249.0,6,6,7,0,27,1
+ACC-5528,2026-Q3,Starter,Retail,Outbound Sales,1036.39,79.0,3,1,4,0,38,1
+ACC-5529,2026-Q2,Starter,Logistics,Outbound Sales,882.21,179.0,7,4,2,1,46,0
+ACC-5530,2026-Q1,Growth,FinTech,Partner Referral,712.3,269.0,10,17,1,1,79,0
+ACC-5531,2025-Q4,Growth,Healthcare,Partner Referral,650.43,269.0,13,18,6,0,81,0
+ACC-5532,2025-Q3,Growth,Retail,Organic / SEO,489.46,349.0,6,8,4,1,25,1
+ACC-5533,2026-Q1,Growth,Healthcare,Paid Search,2185.49,249.0,6,4,1,1,38,1
+ACC-5534,2026-Q2,Starter,Retail,Paid Search,1538.47,79.0,7,3,4,1,79,0
+ACC-5535,2026-Q1,Starter,FinTech,Paid Search,1314.09,79.0,5,3,1,1,48,1
+ACC-5536,2026-Q2,Starter,Retail,Outbound Sales,1219.6,79.0,7,5,6,0,79,0
+ACC-5537,2026-Q3,Growth,Healthcare,Partner Referral,644.44,249.0,4,11,4,0,86,0
+ACC-5538,2026-Q3,Growth,Retail,Partner Referral,542.14,249.0,4,11,7,1,100,0
+ACC-5539,2026-Q3,Enterprise,Retail,Outbound Sales,2416.39,899.0,4,43,4,1,74,0
+ACC-5540,2026-Q4,Starter,Healthcare,Partner Referral,490.24,129.0,2,4,3,1,49,0
+ACC-5541,2026-Q1,Starter,Logistics,Partner Referral,331.13,129.0,8,1,7,0,72,1
+ACC-5542,2026-Q4,Starter,FinTech,Organic / SEO,391.02,79.0,2,3,8,0,88,0
+ACC-5543,2026-Q2,Enterprise,Retail,Partner Referral,1130.79,899.0,7,47,3,1,76,0
+ACC-5544,2025-Q4,Growth,Retail,Outbound Sales,1597.29,249.0,13,11,3,1,88,0
+ACC-5545,2026-Q4,Starter,FinTech,Partner Referral,409.59,79.0,2,4,7,0,81,0
+ACC-5546,2026-Q2,Growth,Retail,Paid Search,2067.7,249.0,4,6,4,1,5,1
+ACC-5547,2025-Q3,Starter,Retail,Partner Referral,309.31,79.0,7,2,2,1,53,1
+ACC-5548,2025-Q3,Growth,Healthcare,Outbound Sales,1354.25,249.0,16,16,2,1,70,0
+ACC-5549,2026-Q3,Starter,Retail,Organic / SEO,366.73,99.0,1,2,2,1,59,1
+ACC-5550,2026-Q1,Growth,Healthcare,Partner Referral,467.89,249.0,10,15,2,1,64,0
+ACC-5551,2026-Q1,Starter,FinTech,Outbound Sales,1684.23,79.0,7,2,9,0,41,1
+ACC-5552,2026-Q3,Starter,Retail,Organic / SEO,412.73,79.0,1,3,1,0,46,1
+ACC-5553,2026-Q4,Growth,Healthcare,Organic / SEO,252.42,249.0,2,12,0,1,47,0
+ACC-5554,2026-Q3,Enterprise,Retail,Partner Referral,1117.82,899.0,4,33,1,1,44,0
+ACC-5555,2026-Q3,Starter,FinTech,Organic / SEO,181.52,129.0,2,1,3,1,54,1
+ACC-5556,2026-Q4,Starter,Retail,Organic / SEO,151.07,79.0,1,3,6,0,49,1
+ACC-5557,2025-Q4,Growth,Logistics,Paid Search,1654.79,249.0,10,9,3,1,5,1
+ACC-5558,2026-Q2,Growth,Logistics,Organic / SEO,371.44,249.0,7,14,0,1,74,0
+ACC-5559,2026-Q3,Starter,FinTech,Outbound Sales,1061.87,79.0,1,1,3,0,23,1
+ACC-5560,2025-Q3,Starter,FinTech,Partner Referral,394.23,129.0,16,5,1,1,78,0
+ACC-5561,2026-Q4,Starter,FinTech,Outbound Sales,689.59,79.0,2,4,5,1,76,0
+ACC-5562,2026-Q3,Growth,Retail,Paid Search,1633.42,249.0,4,18,1,1,84,0
+ACC-5563,2026-Q4,Growth,Retail,Paid Search,1909.35,349.0,2,11,1,1,88,0
+ACC-5564,2025-Q3,Starter,Retail,Paid Search,1352.12,79.0,16,5,5,1,86,0
+ACC-5565,2026-Q3,Starter,Logistics,Partner Referral,447.48,129.0,3,1,1,1,67,1
+ACC-5566,2026-Q2,Starter,Healthcare,Partner Referral,325.49,179.0,3,2,8,0,53,1
+ACC-5567,2026-Q4,Growth,Logistics,Partner Referral,658.21,349.0,2,14,4,0,82,0
+ACC-5568,2026-Q2,Starter,Logistics,Paid Search,1053.25,79.0,5,2,4,1,38,1
+ACC-5569,2025-Q3,Starter,FinTech,Outbound Sales,1165.7,79.0,16,5,2,1,67,0
+ACC-5570,2026-Q2,Growth,Retail,Organic / SEO,394.39,249.0,5,8,6,1,41,1
+ACC-5571,2025-Q3,Growth,Healthcare,Partner Referral,514.11,249.0,16,13,6,0,75,0
+ACC-5572,2026-Q3,Enterprise,Logistics,Organic / SEO,814.71,899.0,4,32,2,1,80,0
+ACC-5573,2026-Q3,Growth,Retail,Paid Search,1313.43,249.0,2,8,10,0,62,1
+ACC-5574,2026-Q1,Enterprise,Healthcare,Organic / SEO,923.83,899.0,10,47,2,1,82,0
+ACC-5575,2026-Q1,Growth,FinTech,Paid Search,1893.56,249.0,10,17,3,0,67,0
+ACC-5576,2026-Q2,Starter,Logistics,Paid Search,1616.37,99.0,2,2,5,0,39,1
+ACC-5577,2026-Q1,Starter,FinTech,Outbound Sales,1130.82,79.0,10,3,6,1,92,0
+ACC-5578,2025-Q4,Growth,FinTech,Paid Search,2284.73,249.0,13,14,5,1,80,0
+ACC-5579,2026-Q2,Growth,Healthcare,Paid Search,2169.74,249.0,7,17,3,1,72,0
+ACC-5580,2026-Q1,Growth,Healthcare,Paid Search,1339.25,269.0,10,15,2,1,78,0
+ACC-5581,2026-Q1,Starter,Logistics,Outbound Sales,1258.1,79.0,10,5,1,1,81,0
+ACC-5582,2026-Q3,Growth,Retail,Paid Search,1645.09,249.0,4,13,2,1,76,0
+ACC-5583,2026-Q1,Starter,Retail,Organic / SEO,379.98,79.0,10,4,0,1,72,0
+ACC-5584,2026-Q3,Growth,Retail,Partner Referral,652.8,299.0,2,6,4,1,31,1
+ACC-5585,2026-Q2,Starter,FinTech,Paid Search,992.63,179.0,5,2,6,0,22,1
+ACC-5586,2025-Q4,Starter,Logistics,Partner Referral,257.79,79.0,13,3,3,1,90,0
+ACC-5587,2026-Q4,Starter,Logistics,Partner Referral,339.72,79.0,1,2,8,0,32,1
+ACC-5588,2026-Q2,Growth,FinTech,Outbound Sales,1001.29,249.0,6,7,3,0,56,1
+ACC-5589,2026-Q3,Growth,Logistics,Partner Referral,665.42,249.0,4,13,3,1,69,0
+ACC-5590,2026-Q1,Starter,Retail,Organic / SEO,328.03,99.0,10,5,2,1,79,0
+ACC-5591,2025-Q4,Starter,Retail,Outbound Sales,1218.53,79.0,7,2,4,1,16,1
+ACC-5592,2026-Q1,Enterprise,Retail,Partner Referral,988.45,919.0,10,40,4,1,95,0
+ACC-5593,2025-Q3,Growth,FinTech,Organic / SEO,427.41,249.0,8,6,1,1,24,1
+ACC-5594,2026-Q4,Growth,FinTech,Outbound Sales,1421.26,249.0,1,10,2,1,57,1
+ACC-5595,2026-Q2,Growth,Logistics,Organic / SEO,350.84,249.0,3,7,6,0,61,1
+ACC-5596,2025-Q4,Growth,Retail,Partner Referral,726.47,249.0,13,12,1,1,81,0
+ACC-5597,2026-Q3,Growth,Retail,Partner Referral,458.36,249.0,2,7,3,1,55,1
+ACC-5598,2026-Q1,Starter,Healthcare,Organic / SEO,449.42,99.0,7,2,6,0,11,1
+ACC-5599,2026-Q4,Growth,Retail,Organic / SEO,546.64,249.0,2,17,3,1,86,0
+ACC-5600,2026-Q1,Growth,Healthcare,Outbound Sales,1268.56,249.0,4,6,4,0,15,1
+ACC-5601,2026-Q4,Enterprise,Retail,Organic / SEO,680.77,899.0,2,37,2,1,78,0
+ACC-5602,2025-Q4,Growth,Retail,Organic / SEO,458.94,249.0,13,13,4,0,74,0
+ACC-5603,2025-Q3,Starter,Logistics,Outbound Sales,569.42,79.0,12,2,3,1,54,1
+ACC-5604,2026-Q2,Starter,FinTech,Organic / SEO,200.67,79.0,4,1,5,0,48,1
+ACC-5605,2026-Q4,Enterprise,FinTech,Outbound Sales,2534.52,919.0,2,52,4,1,75,0
+ACC-5606,2025-Q4,Starter,Retail,Organic / SEO,236.46,129.0,13,3,3,1,96,0
+ACC-5607,2026-Q1,Growth,FinTech,Partner Referral,762.5,269.0,10,15,3,1,56,0
+ACC-5608,2025-Q3,Growth,Logistics,Partner Referral,561.69,249.0,16,17,3,0,85,0
+ACC-5609,2025-Q3,Starter,Retail,Paid Search,1356.37,79.0,16,5,4,1,70,0
+ACC-5610,2025-Q4,Starter,Retail,Organic / SEO,308.61,79.0,5,1,9,0,11,1
+ACC-5611,2025-Q3,Growth,FinTech,Paid Search,1630.3,249.0,9,6,5,0,31,1
+ACC-5612,2025-Q3,Enterprise,FinTech,Paid Search,2737.74,949.0,16,38,3,1,63,0
+ACC-5613,2026-Q2,Starter,Healthcare,Organic / SEO,342.74,129.0,5,1,2,0,34,1
+ACC-5614,2026-Q2,Starter,FinTech,Partner Referral,407.44,79.0,7,5,5,0,66,0
+ACC-5615,2026-Q3,Enterprise,Retail,Paid Search,3290.13,899.0,2,22,4,1,9,1
+ACC-5616,2025-Q3,Growth,FinTech,Outbound Sales,1463.87,249.0,16,17,1,1,73,0
+ACC-5617,2026-Q3,Growth,Retail,Paid Search,1184.64,249.0,4,11,1,1,77,0
+ACC-5618,2025-Q4,Starter,Retail,Partner Referral,501.3,79.0,10,3,6,1,35,1
+ACC-5619,2026-Q3,Enterprise,Logistics,Partner Referral,1228.26,949.0,4,36,6,1,65,0
+ACC-5620,2026-Q4,Enterprise,FinTech,Partner Referral,1114.53,899.0,2,41,2,1,79,0
+ACC-5621,2026-Q3,Starter,Retail,Outbound Sales,1035.22,79.0,4,4,3,1,78,0
+ACC-5622,2026-Q1,Growth,FinTech,Partner Referral,522.78,249.0,10,11,1,0,82,0
+ACC-5623,2026-Q1,Growth,Retail,Paid Search,1969.94,249.0,10,12,3,1,86,0
+ACC-5624,2026-Q3,Starter,FinTech,Outbound Sales,805.81,79.0,2,3,9,0,52,1
+ACC-5625,2026-Q2,Enterprise,Logistics,Paid Search,3249.04,899.0,7,33,2,1,55,0
+ACC-5626,2026-Q4,Enterprise,FinTech,Outbound Sales,2622.99,899.0,2,56,0,1,65,0
+ACC-5627,2026-Q4,Starter,Healthcare,Organic / SEO,309.92,79.0,2,5,4,0,82,0
+ACC-5628,2026-Q2,Growth,Healthcare,Outbound Sales,1510.47,299.0,6,5,2,1,5,1
+ACC-5629,2026-Q4,Growth,Healthcare,Paid Search,2227.28,249.0,2,17,7,1,67,0
+ACC-5630,2025-Q4,Enterprise,Retail,Outbound Sales,2745.28,899.0,13,53,2,1,87,0
+ACC-5631,2025-Q4,Starter,FinTech,Outbound Sales,1166.23,99.0,13,3,1,1,77,0
+ACC-5632,2025-Q3,Starter,Healthcare,Partner Referral,518.51,79.0,7,2,2,1,53,1
+ACC-5633,2026-Q1,Growth,FinTech,Paid Search,1882.38,249.0,10,17,0,1,71,0
+ACC-5634,2026-Q1,Growth,Logistics,Outbound Sales,1171.11,249.0,10,15,2,1,61,0
+ACC-5635,2026-Q2,Starter,Retail,Organic / SEO,295.81,99.0,4,3,3,1,56,1
+ACC-5636,2026-Q1,Growth,Retail,Organic / SEO,275.47,349.0,10,12,5,1,81,0
+ACC-5637,2026-Q4,Growth,Retail,Organic / SEO,408.97,269.0,1,7,3,1,33,1
+ACC-5638,2025-Q4,Starter,Logistics,Partner Referral,618.21,179.0,13,3,2,0,78,0
+ACC-5639,2026-Q4,Starter,Retail,Partner Referral,539.25,79.0,1,1,7,0,54,1
+ACC-5640,2026-Q1,Enterprise,Healthcare,Organic / SEO,1050.25,899.0,10,32,2,1,77,0
+ACC-5641,2025-Q4,Starter,Healthcare,Organic / SEO,271.61,99.0,13,4,4,1,79,0
+ACC-5642,2026-Q3,Growth,Retail,Outbound Sales,1654.23,249.0,4,14,5,1,65,0
+ACC-5643,2026-Q1,Growth,Healthcare,Partner Referral,635.21,249.0,10,14,4,1,88,0
+ACC-5644,2026-Q3,Starter,Retail,Partner Referral,173.41,79.0,3,2,8,0,40,1
+ACC-5645,2026-Q1,Starter,Retail,Paid Search,1062.03,79.0,10,5,3,1,75,0
+ACC-5646,2026-Q3,Enterprise,Retail,Partner Referral,1117.63,899.0,4,39,1,1,75,0
+ACC-5647,2026-Q1,Starter,Retail,Organic / SEO,412.21,129.0,10,5,4,0,85,0
+ACC-5648,2026-Q2,Starter,Retail,Organic / SEO,210.99,79.0,7,3,5,1,70,0
+ACC-5649,2026-Q2,Growth,Healthcare,Paid Search,1565.52,249.0,7,13,6,0,70,0
+ACC-5650,2026-Q1,Growth,Retail,Organic / SEO,273.39,249.0,3,6,9,0,50,1
+ACC-5651,2026-Q4,Starter,FinTech,Outbound Sales,1135.32,79.0,2,3,3,1,92,0
+ACC-5652,2026-Q4,Growth,Retail,Organic / SEO,297.55,249.0,2,19,3,1,81,0
+ACC-5653,2026-Q4,Starter,Retail,Paid Search,1180.53,79.0,1,3,4,1,38,1
+ACC-5654,2026-Q2,Growth,Healthcare,Partner Referral,477.26,349.0,7,14,11,0,53,0
+ACC-5655,2026-Q3,Starter,Logistics,Partner Referral,437.47,79.0,4,5,5,1,73,0
+ACC-5656,2026-Q1,Growth,FinTech,Partner Referral,629.31,249.0,10,17,0,1,82,0
+ACC-5657,2025-Q4,Starter,Logistics,Paid Search,860.81,129.0,8,2,4,0,46,1
+ACC-5658,2026-Q1,Growth,FinTech,Partner Referral,570.75,249.0,10,11,4,1,86,0
+ACC-5659,2026-Q1,Starter,Retail,Outbound Sales,1093.94,179.0,10,3,1,1,66,0
+ACC-5660,2026-Q2,Enterprise,FinTech,Organic / SEO,744.04,919.0,7,32,1,1,90,0
+ACC-5661,2026-Q4,Growth,FinTech,Paid Search,2014.81,349.0,2,18,2,1,75,0
+ACC-5662,2026-Q4,Enterprise,Retail,Organic / SEO,868.72,899.0,2,44,10,1,67,0
+ACC-5663,2025-Q4,Enterprise,Retail,Outbound Sales,2804.73,899.0,13,52,3,1,62,0
+ACC-5664,2026-Q3,Growth,Retail,Paid Search,1223.77,269.0,4,12,1,1,84,0
+ACC-5665,2025-Q4,Starter,FinTech,Partner Referral,612.96,79.0,13,4,4,0,69,0
+ACC-5666,2025-Q4,Growth,FinTech,Paid Search,1968.2,249.0,13,16,4,0,71,0
+ACC-5667,2026-Q4,Growth,Logistics,Paid Search,1751.47,269.0,2,14,5,0,79,0
+ACC-5668,2025-Q3,Growth,Retail,Outbound Sales,1535.5,249.0,7,8,1,1,63,1
+ACC-5669,2025-Q4,Starter,FinTech,Partner Referral,313.44,79.0,10,3,0,0,55,1
+ACC-5670,2026-Q2,Growth,Healthcare,Outbound Sales,2088.11,299.0,7,16,2,0,74,0
+ACC-5671,2025-Q3,Starter,Retail,Organic / SEO,443.64,79.0,6,1,4,0,51,1
+ACC-5672,2026-Q4,Starter,FinTech,Paid Search,684.25,79.0,1,1,5,0,20,1
+ACC-5673,2026-Q2,Growth,Logistics,Partner Referral,698.71,249.0,7,13,1,1,93,0
+ACC-5674,2026-Q2,Starter,FinTech,Partner Referral,365.03,79.0,7,5,0,1,84,0
+ACC-5675,2026-Q1,Starter,FinTech,Partner Referral,622.73,79.0,6,2,6,1,28,1
+ACC-5676,2026-Q2,Starter,Healthcare,Paid Search,1385.09,79.0,7,3,0,1,66,0
+ACC-5677,2026-Q2,Growth,Retail,Partner Referral,534.44,249.0,7,15,3,1,65,0
+ACC-5678,2026-Q2,Growth,Healthcare,Outbound Sales,1376.47,269.0,7,15,0,1,88,0
+ACC-5679,2026-Q4,Growth,Logistics,Organic / SEO,529.18,269.0,2,4,1,0,37,1
+ACC-5680,2026-Q1,Starter,FinTech,Partner Referral,321.98,79.0,3,2,1,1,40,1
+ACC-5681,2026-Q2,Starter,Retail,Paid Search,1327.42,129.0,7,4,3,1,93,0
+ACC-5682,2026-Q1,Starter,Retail,Organic / SEO,307.61,79.0,6,2,3,0,32,1
+ACC-5683,2025-Q3,Growth,Logistics,Organic / SEO,473.11,249.0,16,11,5,1,81,0
+ACC-5684,2026-Q1,Growth,Logistics,Outbound Sales,1839.54,249.0,6,6,3,0,33,1
+ACC-5685,2026-Q1,Growth,Retail,Partner Referral,407.84,269.0,10,15,2,1,67,0
+ACC-5686,2025-Q4,Starter,Retail,Organic / SEO,251.97,129.0,10,3,3,0,38,1
+ACC-5687,2026-Q1,Enterprise,FinTech,Outbound Sales,2380.18,919.0,10,34,3,1,69,0
+ACC-5688,2025-Q4,Growth,Retail,Organic / SEO,359.8,249.0,13,12,3,1,84,0
+ACC-5689,2026-Q2,Growth,Retail,Organic / SEO,402.14,249.0,3,9,6,0,40,1
+ACC-5690,2025-Q3,Growth,Retail,Organic / SEO,445.31,249.0,12,7,5,0,43,1
+ACC-5691,2026-Q2,Growth,Logistics,Partner Referral,503.4,249.0,7,11,2,1,79,0
+ACC-5692,2026-Q1,Growth,Logistics,Partner Referral,638.87,349.0,10,11,6,0,78,0
+ACC-5693,2025-Q3,Starter,Retail,Outbound Sales,796.62,79.0,16,4,2,1,79,0
+ACC-5694,2026-Q3,Starter,FinTech,Paid Search,1407.59,79.0,3,1,1,1,53,1
+ACC-5695,2025-Q3,Growth,Retail,Organic / SEO,586.11,249.0,16,11,1,1,84,0
+ACC-5696,2025-Q4,Enterprise,Retail,Partner Referral,1021.55,899.0,13,33,1,1,86,0
+ACC-5697,2025-Q3,Starter,Logistics,Outbound Sales,1010.85,179.0,6,1,7,0,40,1
+ACC-5698,2025-Q4,Enterprise,Retail,Organic / SEO,760.05,899.0,13,56,3,1,75,0
+ACC-5699,2025-Q4,Growth,Retail,Organic / SEO,265.56,249.0,7,4,9,0,59,1
+ACC-5700,2025-Q3,Enterprise,Retail,Partner Referral,1165.36,919.0,16,39,0,1,80,0
+ACC-5701,2026-Q3,Starter,Healthcare,Organic / SEO,376.38,129.0,1,2,3,0,53,1
+ACC-5702,2025-Q3,Growth,FinTech,Organic / SEO,662.89,249.0,16,13,0,1,61,0
+ACC-5703,2026-Q4,Starter,Logistics,Paid Search,1172.18,79.0,1,1,4,1,20,1
+ACC-5704,2026-Q2,Enterprise,FinTech,Organic / SEO,781.74,949.0,7,38,0,1,70,0
+ACC-5705,2026-Q1,Growth,FinTech,Paid Search,1630.31,269.0,10,11,3,0,64,0
+ACC-5706,2026-Q4,Starter,Healthcare,Paid Search,1255.27,99.0,2,1,2,1,60,1
+ACC-5707,2026-Q1,Starter,FinTech,Partner Referral,354.65,79.0,8,1,3,0,21,1
+ACC-5708,2026-Q2,Starter,Logistics,Partner Referral,516.93,79.0,2,2,5,0,63,1
+ACC-5709,2026-Q2,Growth,FinTech,Paid Search,1852.75,249.0,7,15,3,1,74,0
+ACC-5710,2026-Q3,Starter,Logistics,Partner Referral,437.48,79.0,1,2,7,0,50,1
+ACC-5711,2025-Q4,Growth,Retail,Organic / SEO,408.86,349.0,9,8,4,0,30,1
+ACC-5712,2026-Q4,Growth,FinTech,Organic / SEO,440.76,299.0,1,9,2,0,69,1
+ACC-5713,2025-Q3,Growth,Healthcare,Outbound Sales,1588.78,299.0,16,12,3,1,77,0
+ACC-5714,2026-Q1,Growth,Retail,Paid Search,2072.9,269.0,10,16,2,1,70,0
+ACC-5715,2026-Q2,Enterprise,Retail,Paid Search,2649.32,899.0,7,43,4,1,67,0
+ACC-5716,2026-Q1,Growth,Logistics,Paid Search,2268.12,249.0,10,12,3,1,90,0
+ACC-5717,2026-Q1,Starter,FinTech,Partner Referral,345.44,79.0,10,4,1,1,67,0
+ACC-5718,2025-Q3,Starter,Healthcare,Paid Search,1085.76,79.0,16,5,3,0,65,0
+ACC-5719,2026-Q2,Starter,Retail,Partner Referral,373.12,79.0,7,4,4,1,82,0
+ACC-5720,2026-Q1,Starter,Healthcare,Organic / SEO,288.62,79.0,10,5,2,1,89,0
+ACC-5721,2026-Q3,Starter,FinTech,Organic / SEO,407.03,79.0,2,2,3,1,37,1
+ACC-5722,2026-Q2,Starter,Logistics,Paid Search,1146.4,179.0,7,5,2,1,72,0
+ACC-5723,2026-Q3,Starter,Logistics,Partner Referral,493.35,99.0,4,4,1,1,92,0
+ACC-5724,2026-Q1,Starter,Healthcare,Paid Search,1475.76,79.0,10,3,2,1,72,0
+ACC-5725,2026-Q2,Enterprise,Healthcare,Paid Search,3146.86,899.0,7,46,1,1,62,0
+ACC-5726,2026-Q1,Growth,Retail,Paid Search,1757.6,249.0,10,15,1,1,84,0
+ACC-5727,2026-Q4,Growth,Healthcare,Paid Search,2075.79,249.0,2,12,1,1,92,0
+ACC-5728,2026-Q4,Growth,FinTech,Organic / SEO,440.72,249.0,2,12,2,1,83,0
+ACC-5729,2026-Q3,Growth,Logistics,Organic / SEO,349.48,249.0,3,10,8,0,65,1
+ACC-5730,2025-Q4,Growth,Healthcare,Paid Search,1435.33,269.0,13,13,2,0,75,0
+ACC-5731,2026-Q1,Enterprise,Healthcare,Organic / SEO,643.64,899.0,10,53,2,1,86,0
+ACC-5732,2026-Q2,Growth,Healthcare,Organic / SEO,421.16,269.0,7,14,0,1,71,0
+ACC-5733,2026-Q3,Starter,Retail,Partner Referral,277.13,79.0,1,2,5,1,59,1
+ACC-5734,2026-Q3,Starter,FinTech,Outbound Sales,765.91,79.0,4,4,1,0,52,0
+ACC-5735,2026-Q2,Starter,Healthcare,Organic / SEO,426.45,79.0,7,3,2,1,100,0
+ACC-5736,2026-Q2,Growth,FinTech,Outbound Sales,1559.34,249.0,7,12,3,1,78,0
+ACC-5737,2026-Q2,Growth,Retail,Partner Referral,643.02,269.0,7,17,2,1,81,0
+ACC-5738,2026-Q2,Enterprise,FinTech,Organic / SEO,684.8,899.0,7,47,3,1,75,0
+ACC-5739,2025-Q3,Growth,FinTech,Partner Referral,710.51,249.0,5,6,2,1,15,1
+ACC-5740,2026-Q1,Starter,Logistics,Partner Referral,216.52,79.0,10,5,3,1,100,0
+ACC-5741,2026-Q3,Starter,Retail,Partner Referral,612.71,79.0,4,5,2,1,73,0
+ACC-5742,2026-Q4,Growth,Healthcare,Outbound Sales,1625.13,249.0,2,12,1,1,63,0
+ACC-5743,2026-Q4,Starter,Healthcare,Organic / SEO,442.78,79.0,2,3,7,0,36,1
+ACC-5744,2026-Q1,Growth,FinTech,Partner Referral,670.2,249.0,10,15,1,1,69,0
+ACC-5745,2026-Q1,Enterprise,Logistics,Organic / SEO,749.39,899.0,10,51,2,1,61,0
+ACC-5746,2025-Q3,Growth,Retail,Partner Referral,574.25,249.0,16,18,7,1,92,0
+ACC-5747,2026-Q4,Starter,Retail,Organic / SEO,342.02,79.0,1,2,9,0,56,1
+ACC-5748,2026-Q4,Growth,Healthcare,Paid Search,2238.6,249.0,2,7,2,0,47,1
+ACC-5749,2025-Q4,Growth,Healthcare,Paid Search,1636.82,249.0,13,14,6,0,73,0
+ACC-5750,2025-Q4,Growth,FinTech,Organic / SEO,519.41,249.0,13,14,4,1,97,0
+ACC-5751,2025-Q3,Growth,Healthcare,Partner Referral,741.87,249.0,16,17,2,1,70,0
+ACC-5752,2026-Q1,Starter,Retail,Paid Search,1076.62,79.0,3,1,8,0,46,1
+ACC-5753,2026-Q4,Enterprise,Healthcare,Organic / SEO,931.99,899.0,2,55,2,1,63,0
+ACC-5754,2025-Q3,Starter,FinTech,Outbound Sales,576.37,79.0,16,4,5,1,76,0
+ACC-5755,2026-Q4,Starter,Logistics,Organic / SEO,330.04,99.0,1,2,3,1,74,1
+ACC-5756,2026-Q4,Growth,Healthcare,Partner Referral,703.82,299.0,1,10,3,0,48,1
+ACC-5757,2026-Q1,Enterprise,FinTech,Outbound Sales,2287.04,899.0,10,49,1,1,91,0
+ACC-5758,2026-Q4,Enterprise,FinTech,Organic / SEO,693.84,949.0,2,49,4,1,71,0
+ACC-5759,2026-Q2,Growth,Logistics,Outbound Sales,1166.41,249.0,7,19,3,1,93,0
+ACC-5760,2026-Q2,Enterprise,Retail,Partner Referral,901.05,899.0,7,39,2,1,66,0
+ACC-5761,2026-Q2,Starter,Retail,Paid Search,1981.6,79.0,4,1,3,0,32,1
+ACC-5762,2026-Q3,Growth,FinTech,Partner Referral,645.07,249.0,4,14,4,1,82,0
+ACC-5763,2026-Q4,Enterprise,Logistics,Partner Referral,923.66,899.0,1,29,5,0,50,1
+ACC-5764,2026-Q3,Growth,Healthcare,Partner Referral,669.43,249.0,4,13,0,1,82,0
+ACC-5765,2025-Q3,Starter,Healthcare,Organic / SEO,150.0,129.0,16,4,1,1,79,0
+ACC-5766,2026-Q2,Starter,Logistics,Outbound Sales,1009.75,129.0,7,4,3,1,77,0
+ACC-5767,2025-Q3,Growth,Healthcare,Outbound Sales,1386.14,249.0,16,16,5,0,74,0
+ACC-5768,2026-Q2,Starter,Retail,Partner Referral,527.56,79.0,7,3,4,1,100,0
+ACC-5769,2026-Q1,Growth,Logistics,Paid Search,1306.83,249.0,10,16,1,1,75,0
+ACC-5770,2026-Q1,Starter,FinTech,Outbound Sales,587.28,79.0,10,3,2,1,74,0
+ACC-5771,2026-Q3,Enterprise,Healthcare,Partner Referral,1059.34,899.0,4,33,2,1,70,0
+ACC-5772,2025-Q4,Starter,FinTech,Organic / SEO,454.81,79.0,10,2,4,0,50,1
+ACC-5773,2026-Q1,Starter,Retail,Paid Search,913.23,79.0,6,2,3,1,56,1
+ACC-5774,2026-Q3,Starter,Logistics,Paid Search,882.12,79.0,2,2,4,0,48,1
+ACC-5775,2026-Q3,Growth,Retail,Paid Search,2396.24,249.0,4,18,0,1,74,0
+ACC-5776,2026-Q1,Starter,Retail,Organic / SEO,463.58,79.0,3,3,4,1,64,1
+ACC-5777,2026-Q2,Starter,Healthcare,Partner Referral,582.73,79.0,6,2,8,0,31,1
+ACC-5778,2026-Q1,Starter,FinTech,Organic / SEO,329.5,79.0,10,4,2,1,75,0
+ACC-5779,2026-Q3,Starter,Healthcare,Partner Referral,377.45,99.0,3,1,8,0,49,1
+ACC-5780,2026-Q2,Enterprise,FinTech,Outbound Sales,2802.26,899.0,7,37,0,1,73,0
+ACC-5781,2026-Q2,Enterprise,FinTech,Partner Referral,1031.48,919.0,7,49,3,1,90,0
+ACC-5782,2026-Q4,Starter,Healthcare,Outbound Sales,706.87,79.0,1,2,8,0,46,1
+ACC-5783,2025-Q4,Growth,Healthcare,Organic / SEO,354.33,249.0,10,5,2,1,30,1
+ACC-5784,2026-Q4,Growth,FinTech,Organic / SEO,258.77,249.0,2,16,1,1,73,0
+ACC-5785,2025-Q3,Starter,Logistics,Paid Search,974.48,79.0,16,5,7,0,64,0
+ACC-5786,2025-Q4,Growth,Retail,Organic / SEO,564.62,269.0,13,13,3,1,100,0
+ACC-5787,2025-Q3,Growth,Retail,Paid Search,2137.7,249.0,16,13,5,1,74,0
+ACC-5788,2025-Q3,Starter,FinTech,Organic / SEO,176.27,99.0,4,2,6,0,60,1
+ACC-5789,2025-Q3,Starter,Retail,Outbound Sales,1259.76,99.0,16,3,3,1,87,0
+ACC-5790,2026-Q1,Growth,FinTech,Paid Search,1802.63,299.0,10,16,2,1,80,0
+ACC-5791,2026-Q3,Growth,FinTech,Partner Referral,603.5,249.0,4,12,4,0,79,0
+ACC-5792,2026-Q3,Starter,Healthcare,Outbound Sales,948.09,79.0,2,2,6,0,5,1
+ACC-5793,2026-Q3,Starter,Healthcare,Paid Search,1516.64,79.0,2,1,5,0,59,1
+ACC-5794,2026-Q2,Starter,FinTech,Partner Referral,329.33,99.0,7,4,3,1,81,0
+ACC-5795,2026-Q2,Starter,Retail,Paid Search,1155.96,179.0,7,5,2,1,89,0
+ACC-5796,2026-Q3,Enterprise,Logistics,Paid Search,3271.38,999.0,4,41,3,1,86,0
+ACC-5797,2026-Q3,Starter,Logistics,Organic / SEO,284.24,79.0,3,3,4,0,68,1
+ACC-5798,2026-Q2,Starter,Healthcare,Partner Referral,448.45,79.0,7,5,0,1,65,0
+ACC-5799,2026-Q3,Enterprise,FinTech,Partner Referral,1007.62,999.0,2,22,4,1,36,1
+ACC-5800,2026-Q3,Growth,Healthcare,Paid Search,1909.87,249.0,4,13,0,1,98,0
+ACC-5801,2026-Q1,Starter,Logistics,Outbound Sales,1073.02,79.0,5,2,10,0,30,1
+ACC-5802,2026-Q3,Growth,Retail,Organic / SEO,391.09,249.0,3,8,0,0,68,1
+ACC-5803,2026-Q2,Starter,FinTech,Organic / SEO,348.01,79.0,4,3,7,0,42,1
+ACC-5804,2026-Q2,Starter,Retail,Organic / SEO,355.72,99.0,7,3,3,1,70,0
+ACC-5805,2026-Q1,Enterprise,Logistics,Outbound Sales,3188.95,899.0,10,36,0,1,72,0
+ACC-5806,2026-Q2,Starter,Retail,Outbound Sales,867.48,79.0,2,2,8,0,71,1
+ACC-5807,2026-Q4,Starter,Retail,Organic / SEO,301.44,179.0,2,3,2,1,59,0
+ACC-5808,2026-Q3,Growth,Healthcare,Organic / SEO,367.72,249.0,4,11,5,1,70,0
+ACC-5809,2026-Q3,Growth,Logistics,Partner Referral,586.68,249.0,2,6,2,0,26,1
+ACC-5810,2026-Q3,Starter,FinTech,Paid Search,1816.81,79.0,2,2,2,0,35,1
+ACC-5811,2026-Q3,Enterprise,Logistics,Partner Referral,1184.52,949.0,4,42,4,1,87,0
+ACC-5812,2025-Q4,Enterprise,FinTech,Outbound Sales,2175.77,899.0,10,12,3,1,26,1
+ACC-5813,2026-Q1,Starter,Logistics,Partner Referral,380.85,79.0,10,4,3,0,72,0
+ACC-5814,2026-Q3,Starter,Retail,Outbound Sales,910.65,79.0,2,1,6,0,9,1
+ACC-5815,2025-Q3,Starter,Logistics,Partner Referral,538.29,179.0,16,4,3,1,100,0
+ACC-5816,2025-Q4,Starter,Healthcare,Organic / SEO,254.08,99.0,7,1,6,0,22,1
+ACC-5817,2026-Q4,Growth,Retail,Organic / SEO,540.71,299.0,1,4,1,1,49,1
+ACC-5818,2026-Q2,Enterprise,Retail,Outbound Sales,2370.05,949.0,7,51,2,1,63,0
+ACC-5819,2026-Q1,Growth,Healthcare,Organic / SEO,346.69,249.0,10,12,1,1,58,0
+ACC-5820,2025-Q3,Starter,FinTech,Outbound Sales,1570.45,79.0,16,5,0,1,77,0
+ACC-5821,2025-Q4,Starter,Retail,Outbound Sales,1053.2,179.0,10,2,4,0,44,1
+ACC-5822,2026-Q1,Growth,Healthcare,Outbound Sales,1448.53,249.0,10,14,6,0,84,0
+ACC-5823,2026-Q4,Starter,Retail,Outbound Sales,670.92,179.0,2,4,3,1,74,0
+ACC-5824,2026-Q4,Growth,FinTech,Paid Search,2412.79,269.0,2,12,0,1,69,0
+ACC-5825,2026-Q2,Growth,FinTech,Organic / SEO,490.48,269.0,7,19,3,1,79,0
+ACC-5826,2026-Q2,Growth,FinTech,Partner Referral,671.16,269.0,7,15,6,0,71,0
+ACC-5827,2025-Q3,Starter,Healthcare,Organic / SEO,239.42,99.0,16,5,2,1,55,0
+ACC-5828,2026-Q1,Starter,Retail,Outbound Sales,1265.12,79.0,7,2,8,0,55,1
+ACC-5829,2026-Q3,Growth,Retail,Organic / SEO,450.38,349.0,4,16,8,1,77,0
+ACC-5830,2025-Q3,Starter,FinTech,Paid Search,962.41,79.0,6,2,3,0,54,1
+ACC-5831,2025-Q4,Starter,FinTech,Organic / SEO,153.94,129.0,13,5,0,1,62,0
+ACC-5832,2026-Q2,Enterprise,FinTech,Paid Search,2918.87,899.0,7,48,4,1,85,0
+ACC-5833,2026-Q2,Starter,FinTech,Paid Search,1071.72,129.0,2,2,6,0,25,1
+ACC-5834,2026-Q4,Growth,Retail,Paid Search,1630.92,299.0,1,6,6,0,49,1
+ACC-5835,2025-Q4,Growth,Retail,Organic / SEO,336.5,269.0,13,12,3,1,76,0
+ACC-5836,2026-Q4,Growth,Retail,Partner Referral,494.41,249.0,2,13,1,1,81,0
+ACC-5837,2026-Q2,Growth,Logistics,Partner Referral,755.99,249.0,7,13,0,1,74,0
+ACC-5838,2026-Q1,Growth,Logistics,Partner Referral,624.37,249.0,10,13,1,1,100,0
+ACC-5839,2025-Q3,Enterprise,FinTech,Paid Search,2898.29,919.0,16,56,2,1,80,0
+ACC-5840,2025-Q3,Growth,Healthcare,Organic / SEO,435.62,249.0,4,4,7,0,32,1
+ACC-5841,2026-Q2,Growth,Logistics,Organic / SEO,304.04,249.0,7,12,1,1,78,0
+ACC-5842,2026-Q4,Growth,Retail,Paid Search,1290.84,349.0,1,4,8,1,51,1
+ACC-5843,2026-Q1,Starter,Retail,Partner Referral,367.64,79.0,3,1,5,1,53,1
+ACC-5844,2026-Q2,Growth,FinTech,Organic / SEO,308.34,249.0,7,17,9,0,75,0
+ACC-5845,2026-Q2,Starter,Retail,Organic / SEO,298.51,129.0,7,5,3,1,73,0
+ACC-5846,2026-Q1,Growth,Logistics,Organic / SEO,388.97,249.0,6,8,2,1,39,1
+ACC-5847,2026-Q4,Starter,Retail,Paid Search,1316.86,99.0,2,4,2,1,100,0
+ACC-5848,2025-Q3,Starter,Retail,Organic / SEO,383.46,79.0,16,4,3,1,85,0
+ACC-5849,2026-Q1,Growth,Logistics,Paid Search,2000.16,299.0,10,19,0,1,72,0
+ACC-5850,2026-Q2,Enterprise,FinTech,Organic / SEO,730.86,899.0,7,34,2,1,73,0
+ACC-5851,2026-Q4,Starter,Logistics,Organic / SEO,270.89,179.0,2,4,2,1,63,0
+ACC-5852,2026-Q4,Enterprise,Retail,Outbound Sales,2684.41,919.0,2,38,3,1,65,0
+ACC-5853,2026-Q1,Starter,Retail,Partner Referral,577.65,79.0,10,5,5,0,79,0
+ACC-5854,2025-Q4,Enterprise,Logistics,Organic / SEO,756.24,949.0,3,18,3,1,38,1
+ACC-5855,2025-Q3,Starter,Healthcare,Partner Referral,359.55,79.0,16,4,1,1,69,0
+ACC-5856,2025-Q4,Enterprise,Retail,Paid Search,3133.66,899.0,13,48,3,1,64,0
+ACC-5857,2025-Q3,Enterprise,FinTech,Organic / SEO,651.03,899.0,16,39,1,1,77,0
+ACC-5858,2026-Q1,Enterprise,Healthcare,Partner Referral,1185.55,899.0,10,40,1,1,71,0
+ACC-5859,2025-Q3,Growth,Healthcare,Outbound Sales,1270.03,349.0,16,12,7,1,80,0
+ACC-5860,2026-Q3,Starter,FinTech,Outbound Sales,1127.21,79.0,4,4,2,1,81,0
+ACC-5861,2025-Q3,Growth,Healthcare,Paid Search,1958.21,249.0,12,4,3,0,20,1
+ACC-5862,2026-Q3,Enterprise,Logistics,Organic / SEO,862.33,899.0,4,49,2,1,70,0
+ACC-5863,2026-Q3,Starter,Logistics,Partner Referral,449.79,179.0,3,2,7,0,30,1
+ACC-5864,2026-Q1,Starter,Logistics,Paid Search,1188.08,79.0,10,4,1,0,81,0
+ACC-5865,2026-Q3,Starter,Healthcare,Outbound Sales,1439.68,79.0,4,3,3,1,81,0
+ACC-5866,2026-Q2,Growth,Retail,Outbound Sales,1391.04,249.0,7,18,6,1,86,0
+ACC-5867,2026-Q4,Starter,Retail,Organic / SEO,190.15,79.0,1,2,7,0,30,1
+ACC-5868,2025-Q4,Starter,Retail,Partner Referral,534.4,79.0,6,3,7,0,37,1
+ACC-5869,2026-Q2,Starter,Logistics,Paid Search,1125.69,99.0,3,3,2,1,41,1
+ACC-5870,2026-Q1,Growth,Healthcare,Organic / SEO,485.96,249.0,10,15,4,1,83,0
+ACC-5871,2026-Q2,Starter,Logistics,Organic / SEO,345.47,179.0,3,2,6,1,51,1
+ACC-5872,2026-Q4,Growth,Healthcare,Organic / SEO,434.79,269.0,2,13,1,1,76,0
+ACC-5873,2025-Q4,Growth,Retail,Organic / SEO,445.54,249.0,13,18,4,0,96,0
+ACC-5874,2025-Q3,Enterprise,FinTech,Paid Search,2853.17,999.0,16,52,1,1,89,0
+ACC-5875,2026-Q2,Starter,Healthcare,Paid Search,543.51,79.0,5,2,7,0,42,1
+ACC-5876,2026-Q3,Starter,Retail,Organic / SEO,305.55,79.0,4,3,3,1,77,0
+ACC-5877,2026-Q2,Starter,Retail,Partner Referral,360.83,179.0,7,3,5,0,85,0
+ACC-5878,2026-Q3,Enterprise,FinTech,Outbound Sales,2648.24,899.0,4,34,0,1,80,0
+ACC-5879,2025-Q3,Starter,Healthcare,Paid Search,1176.43,79.0,13,3,3,0,48,1
+ACC-5880,2026-Q2,Growth,Healthcare,Partner Referral,448.32,269.0,7,19,2,1,74,0
+ACC-5881,2025-Q4,Growth,Logistics,Organic / SEO,379.55,249.0,6,6,4,1,44,1
+ACC-5882,2026-Q2,Enterprise,Healthcare,Paid Search,2975.61,899.0,7,38,3,1,79,0
+ACC-5883,2026-Q4,Growth,Retail,Organic / SEO,352.79,349.0,1,5,8,0,25,1
+ACC-5884,2026-Q1,Starter,Retail,Organic / SEO,256.71,99.0,10,4,2,1,73,0
+ACC-5885,2025-Q4,Starter,Retail,Outbound Sales,1306.81,79.0,13,4,5,1,70,0
+ACC-5886,2025-Q3,Growth,FinTech,Paid Search,1746.91,299.0,5,8,2,1,57,1
+ACC-5887,2025-Q4,Starter,Retail,Partner Referral,478.29,79.0,8,2,5,0,49,1
+ACC-5888,2026-Q4,Growth,Retail,Organic / SEO,368.75,269.0,1,5,2,1,58,1
+ACC-5889,2026-Q3,Starter,Healthcare,Organic / SEO,182.9,99.0,2,3,10,0,16,1
+ACC-5890,2025-Q3,Growth,FinTech,Outbound Sales,1386.55,249.0,16,12,1,1,61,0
+ACC-5891,2026-Q1,Starter,Healthcare,Paid Search,1550.41,79.0,4,3,1,1,59,1
+ACC-5892,2026-Q3,Starter,Logistics,Partner Referral,298.3,79.0,4,4,4,1,66,0
+ACC-5893,2026-Q3,Growth,FinTech,Outbound Sales,1341.32,269.0,1,4,6,0,46,1
+ACC-5894,2026-Q4,Starter,Healthcare,Partner Referral,492.12,79.0,2,4,9,0,80,0
+ACC-5895,2026-Q2,Starter,Healthcare,Organic / SEO,322.25,79.0,3,2,9,0,53,1
+ACC-5896,2026-Q2,Starter,Healthcare,Paid Search,1169.76,79.0,7,3,4,1,94,0
+ACC-5897,2026-Q2,Growth,FinTech,Partner Referral,637.72,249.0,7,14,1,0,85,0
+ACC-5898,2026-Q2,Growth,FinTech,Paid Search,1843.14,249.0,4,5,3,0,27,1
+ACC-5899,2026-Q4,Growth,Logistics,Partner Referral,738.13,299.0,2,14,1,1,79,0
+ACC-5900,2026-Q1,Growth,FinTech,Paid Search,1807.83,249.0,7,5,2,0,40,1
+ACC-5901,2025-Q4,Starter,Healthcare,Paid Search,796.23,129.0,9,1,1,0,68,1
+ACC-5902,2025-Q3,Starter,Logistics,Outbound Sales,813.67,79.0,6,2,4,0,46,1
+ACC-5903,2026-Q1,Starter,Logistics,Partner Referral,470.54,179.0,10,3,2,1,81,0
+ACC-5904,2026-Q3,Growth,FinTech,Paid Search,2080.05,249.0,1,9,2,1,57,1
+ACC-5905,2025-Q3,Growth,Logistics,Paid Search,1833.57,249.0,16,13,3,1,83,0
+ACC-5906,2026-Q4,Enterprise,Retail,Partner Referral,1104.36,899.0,2,32,2,1,62,0
+ACC-5907,2026-Q1,Enterprise,Retail,Organic / SEO,724.72,919.0,10,54,1,1,82,0
+ACC-5908,2026-Q4,Growth,Retail,Paid Search,1276.9,299.0,2,10,4,1,52,1
+ACC-5909,2026-Q3,Starter,Logistics,Organic / SEO,192.32,79.0,3,2,5,1,42,1
+ACC-5910,2026-Q3,Growth,Retail,Organic / SEO,507.63,349.0,4,12,2,1,93,0
+ACC-5911,2026-Q1,Enterprise,FinTech,Paid Search,2653.18,919.0,10,54,1,1,94,0
+ACC-5912,2026-Q3,Starter,Healthcare,Partner Referral,432.9,79.0,4,4,3,0,80,0
+ACC-5913,2025-Q3,Starter,Retail,Organic / SEO,502.09,99.0,16,4,3,0,94,0
+ACC-5914,2026-Q3,Growth,FinTech,Organic / SEO,556.7,349.0,4,13,1,1,79,0
+ACC-5915,2026-Q4,Growth,FinTech,Paid Search,1711.51,249.0,2,12,2,1,92,0
+ACC-5916,2026-Q2,Enterprise,Logistics,Paid Search,3031.59,919.0,7,43,2,1,87,0
+ACC-5917,2026-Q2,Enterprise,FinTech,Organic / SEO,691.49,899.0,2,19,4,0,47,1
+ACC-5918,2026-Q3,Enterprise,Retail,Organic / SEO,701.02,919.0,4,37,2,1,86,0
+ACC-5919,2025-Q4,Growth,Logistics,Organic / SEO,417.54,249.0,13,13,4,1,84,0
+ACC-5920,2026-Q3,Starter,Retail,Outbound Sales,564.95,79.0,4,4,5,0,87,0
+ACC-5921,2026-Q3,Starter,FinTech,Paid Search,1419.03,79.0,3,1,5,0,28,1
+ACC-5922,2025-Q4,Starter,Logistics,Outbound Sales,1071.9,79.0,13,4,4,0,61,0
+ACC-5923,2026-Q3,Growth,Healthcare,Organic / SEO,342.97,299.0,4,16,1,1,73,0
+ACC-5924,2026-Q3,Enterprise,Healthcare,Outbound Sales,2492.0,899.0,4,50,0,1,72,0
+ACC-5925,2025-Q4,Enterprise,Logistics,Partner Referral,969.63,899.0,13,35,1,1,86,0
+ACC-5926,2026-Q4,Starter,Logistics,Organic / SEO,295.64,79.0,2,5,2,1,71,0
+ACC-5927,2026-Q4,Enterprise,FinTech,Partner Referral,1092.15,899.0,2,39,1,1,68,0
+ACC-5928,2025-Q4,Growth,FinTech,Outbound Sales,1454.46,249.0,13,17,4,0,60,0
+ACC-5929,2026-Q2,Enterprise,FinTech,Outbound Sales,2503.58,899.0,7,46,1,0,76,0
+ACC-5930,2026-Q3,Starter,Healthcare,Organic / SEO,371.85,79.0,1,2,4,0,58,1
+ACC-5931,2026-Q1,Starter,Logistics,Outbound Sales,601.8,129.0,10,4,5,1,78,0
+ACC-5932,2026-Q3,Starter,FinTech,Partner Referral,271.77,79.0,2,2,11,0,15,1
+ACC-5933,2026-Q1,Growth,Retail,Paid Search,1934.42,249.0,10,11,1,1,54,0
+ACC-5934,2026-Q4,Growth,Retail,Organic / SEO,500.26,249.0,2,11,2,1,89,0
+ACC-5935,2026-Q1,Enterprise,Retail,Outbound Sales,2468.68,919.0,10,40,2,1,86,0
+ACC-5936,2026-Q1,Starter,Healthcare,Partner Referral,325.87,79.0,10,4,1,1,82,0
+ACC-5937,2026-Q3,Starter,Retail,Paid Search,1328.36,79.0,2,2,6,0,64,1
+ACC-5938,2026-Q1,Growth,FinTech,Paid Search,1728.21,269.0,10,17,2,1,88,0
+ACC-5939,2026-Q2,Growth,FinTech,Partner Referral,807.69,249.0,7,11,1,1,83,0
+ACC-5940,2025-Q3,Growth,Logistics,Partner Referral,585.82,299.0,16,11,0,1,64,0
+ACC-5941,2025-Q4,Starter,Logistics,Partner Referral,560.08,179.0,13,3,8,0,53,0
+ACC-5942,2026-Q3,Starter,Retail,Paid Search,1294.74,79.0,4,3,4,1,84,0
+ACC-5943,2026-Q4,Starter,FinTech,Outbound Sales,1035.33,99.0,1,2,6,0,63,1
+ACC-5944,2026-Q2,Starter,Healthcare,Partner Referral,472.25,79.0,7,5,1,0,83,0
+ACC-5945,2025-Q3,Starter,Retail,Paid Search,1113.75,129.0,11,2,9,0,51,1
+ACC-5946,2026-Q2,Growth,Retail,Outbound Sales,1183.52,249.0,7,19,3,1,76,0
+ACC-5947,2026-Q4,Starter,Healthcare,Partner Referral,300.53,79.0,1,3,6,0,55,1
+ACC-5948,2026-Q4,Starter,Healthcare,Partner Referral,297.77,129.0,1,1,6,0,29,1
+ACC-5949,2026-Q3,Growth,Healthcare,Paid Search,1443.51,249.0,4,18,6,0,58,0
+ACC-5950,2026-Q4,Enterprise,Retail,Paid Search,3362.36,999.0,1,15,5,0,77,1
+ACC-5951,2026-Q2,Starter,Healthcare,Organic / SEO,232.55,79.0,5,2,8,0,48,1
+ACC-5952,2025-Q3,Starter,Healthcare,Partner Referral,378.57,79.0,16,3,1,1,70,0
+ACC-5953,2026-Q4,Starter,FinTech,Organic / SEO,202.31,79.0,2,3,4,1,85,0
+ACC-5954,2025-Q4,Growth,FinTech,Paid Search,1753.2,249.0,9,10,2,0,78,1
+ACC-5955,2025-Q3,Enterprise,Logistics,Partner Referral,922.74,949.0,16,36,4,1,90,0
+ACC-5956,2026-Q1,Starter,Logistics,Organic / SEO,150.0,79.0,4,2,4,0,25,1
+ACC-5957,2026-Q4,Growth,Logistics,Outbound Sales,1267.23,249.0,2,19,5,0,80,0
+ACC-5958,2026-Q1,Growth,Healthcare,Partner Referral,644.39,249.0,10,19,4,0,70,0
+ACC-5959,2026-Q1,Growth,Retail,Outbound Sales,1936.38,249.0,3,9,5,0,44,1
+ACC-5960,2026-Q1,Starter,Logistics,Paid Search,1119.2,129.0,10,3,2,1,68,0
+ACC-5961,2026-Q1,Growth,Healthcare,Organic / SEO,429.97,269.0,10,16,0,1,83,0
+ACC-5962,2026-Q3,Enterprise,FinTech,Paid Search,3219.26,949.0,4,47,2,1,52,0
+ACC-5963,2026-Q2,Starter,Retail,Outbound Sales,873.98,79.0,7,3,3,0,83,0
+ACC-5964,2025-Q4,Growth,Healthcare,Organic / SEO,593.67,249.0,13,13,3,1,80,0
+ACC-5965,2026-Q1,Starter,Retail,Organic / SEO,164.32,79.0,10,4,5,1,74,0
+ACC-5966,2026-Q2,Starter,Retail,Paid Search,1322.71,79.0,7,3,5,1,66,0
+ACC-5967,2026-Q3,Growth,Retail,Organic / SEO,439.1,249.0,1,9,7,0,44,1
+ACC-5968,2026-Q4,Starter,Healthcare,Paid Search,1111.63,79.0,1,2,4,0,17,1
+ACC-5969,2026-Q2,Starter,FinTech,Paid Search,975.48,79.0,7,5,1,1,76,0
+ACC-5970,2026-Q1,Starter,Logistics,Paid Search,1316.17,179.0,4,3,7,0,69,1
+ACC-5971,2026-Q4,Enterprise,Logistics,Organic / SEO,659.79,899.0,2,44,0,1,88,0
+ACC-5972,2025-Q4,Enterprise,FinTech,Partner Referral,966.38,919.0,13,51,2,1,90,0
+ACC-5973,2026-Q4,Starter,FinTech,Outbound Sales,1178.03,99.0,1,2,10,0,65,1
+ACC-5974,2026-Q1,Growth,FinTech,Outbound Sales,1153.79,249.0,10,13,1,1,94,0
+ACC-5975,2026-Q4,Enterprise,Logistics,Outbound Sales,2881.71,949.0,2,49,2,1,77,0
+ACC-5976,2025-Q4,Growth,Healthcare,Outbound Sales,1547.84,249.0,7,6,1,1,55,1
+ACC-5977,2026-Q1,Enterprise,FinTech,Paid Search,3237.11,899.0,10,41,3,1,73,0
+ACC-5978,2025-Q3,Growth,Healthcare,Organic / SEO,513.5,249.0,9,5,3,1,30,1
+ACC-5979,2026-Q4,Starter,FinTech,Organic / SEO,354.78,79.0,1,2,7,0,26,1
+ACC-5980,2025-Q3,Growth,Retail,Paid Search,1546.39,249.0,11,5,5,0,75,1
+ACC-5981,2026-Q2,Starter,Logistics,Organic / SEO,256.01,99.0,3,2,8,0,52,1
+ACC-5982,2025-Q4,Starter,Retail,Paid Search,1183.1,79.0,9,2,8,0,68,1
+ACC-5983,2026-Q4,Starter,FinTech,Organic / SEO,276.39,99.0,2,3,1,1,79,0
+ACC-5984,2026-Q3,Starter,Logistics,Partner Referral,235.54,79.0,4,3,0,1,64,0
+ACC-5985,2026-Q1,Growth,Retail,Paid Search,2080.28,349.0,10,13,3,1,100,0
+ACC-5986,2025-Q3,Enterprise,FinTech,Paid Search,3012.33,999.0,16,48,1,1,70,0
+ACC-5987,2025-Q3,Starter,Retail,Organic / SEO,197.71,79.0,16,5,9,0,74,0
+ACC-5988,2026-Q2,Starter,Logistics,Organic / SEO,352.83,79.0,7,4,5,1,75,0
+ACC-5989,2026-Q1,Enterprise,FinTech,Outbound Sales,2612.06,899.0,10,42,2,1,77,0
+ACC-5990,2026-Q3,Enterprise,Healthcare,Organic / SEO,679.82,899.0,3,18,1,1,54,1
+ACC-5991,2026-Q2,Growth,Healthcare,Organic / SEO,533.14,249.0,4,6,2,0,20,1
+ACC-5992,2025-Q3,Growth,Healthcare,Organic / SEO,447.49,249.0,16,12,2,1,79,0
+ACC-5993,2025-Q3,Growth,FinTech,Organic / SEO,492.87,249.0,4,5,4,0,32,1
+ACC-5994,2025-Q4,Growth,FinTech,Paid Search,1412.62,249.0,13,16,2,1,85,0
+ACC-5995,2026-Q2,Starter,Retail,Outbound Sales,951.49,79.0,4,1,3,0,71,1
+ACC-5996,2025-Q4,Growth,Retail,Paid Search,1863.94,299.0,13,13,3,1,66,0
+ACC-5997,2026-Q2,Growth,FinTech,Partner Referral,565.46,269.0,7,18,3,1,87,0
+ACC-5998,2026-Q3,Growth,Logistics,Organic / SEO,560.32,249.0,3,6,5,0,33,1
+ACC-5999,2026-Q1,Starter,Healthcare,Outbound Sales,711.35,129.0,10,4,2,1,75,0
+ACC-6000,2025-Q3,Starter,Logistics,Organic / SEO,386.19,129.0,16,5,1,1,85,0
+ACC-6001,2026-Q1,Starter,FinTech,Paid Search,936.09,79.0,10,5,2,1,82,0
+ACC-6002,2026-Q3,Starter,Logistics,Paid Search,1051.26,79.0,1,3,3,1,17,1
+ACC-6003,2026-Q4,Enterprise,FinTech,Organic / SEO,837.63,899.0,2,36,1,1,82,0
+ACC-6004,2026-Q4,Starter,Logistics,Organic / SEO,150.0,79.0,1,2,12,0,54,1
+ACC-6005,2026-Q3,Starter,Retail,Partner Referral,185.63,79.0,2,2,3,1,34,1
+ACC-6006,2026-Q3,Starter,Logistics,Paid Search,1554.93,99.0,3,2,3,0,52,1
+ACC-6007,2026-Q3,Growth,Healthcare,Partner Referral,460.95,299.0,4,12,2,1,88,0
+ACC-6008,2026-Q1,Starter,Healthcare,Partner Referral,482.05,79.0,5,2,4,0,45,1
+ACC-6009,2025-Q4,Starter,Healthcare,Organic / SEO,352.64,99.0,13,3,0,1,69,0
+ACC-6010,2026-Q2,Starter,Retail,Partner Referral,605.01,79.0,5,2,5,0,50,1
+ACC-6011,2026-Q1,Starter,Healthcare,Organic / SEO,150.0,129.0,10,3,3,1,68,0
+ACC-6012,2026-Q2,Growth,Retail,Partner Referral,594.25,249.0,7,15,2,1,74,0
+ACC-6013,2026-Q2,Enterprise,Healthcare,Paid Search,3710.99,899.0,7,42,2,1,85,0
+ACC-6014,2025-Q3,Enterprise,Healthcare,Partner Referral,1087.35,899.0,16,37,3,1,79,0
+ACC-6015,2025-Q4,Starter,FinTech,Paid Search,788.95,79.0,8,1,4,1,37,1
+ACC-6016,2025-Q3,Starter,Logistics,Paid Search,776.48,79.0,14,2,4,0,41,1
+ACC-6017,2025-Q4,Growth,Healthcare,Organic / SEO,569.4,249.0,13,12,2,1,61,0
+ACC-6018,2026-Q4,Starter,Logistics,Organic / SEO,210.45,79.0,2,3,5,1,76,0
+ACC-6019,2026-Q3,Starter,Logistics,Partner Referral,378.13,99.0,2,2,5,0,10,1
+ACC-6020,2026-Q1,Starter,Retail,Organic / SEO,412.8,79.0,10,4,4,1,87,0
+ACC-6021,2026-Q4,Starter,Retail,Organic / SEO,437.6,79.0,2,2,8,0,38,1
+ACC-6022,2025-Q4,Enterprise,FinTech,Paid Search,3182.81,899.0,13,36,3,1,67,0
+ACC-6023,2026-Q3,Growth,Healthcare,Partner Referral,718.69,249.0,1,8,4,0,54,1
+ACC-6024,2026-Q3,Growth,Retail,Paid Search,1924.7,249.0,1,10,4,1,19,1
+ACC-6025,2026-Q1,Starter,Healthcare,Organic / SEO,250.09,179.0,10,3,2,1,64,0
+ACC-6026,2026-Q1,Starter,Healthcare,Organic / SEO,273.64,79.0,4,2,7,0,16,1
+ACC-6027,2026-Q1,Starter,FinTech,Organic / SEO,271.43,79.0,10,5,3,1,68,0
+ACC-6028,2026-Q1,Growth,Retail,Partner Referral,733.72,249.0,10,11,2,1,77,0
+ACC-6029,2025-Q3,Starter,Retail,Paid Search,1635.12,79.0,13,2,7,0,27,1
+ACC-6030,2026-Q1,Starter,Logistics,Partner Referral,516.28,179.0,10,5,3,0,86,0
+ACC-6031,2026-Q4,Growth,FinTech,Outbound Sales,1237.48,249.0,2,13,0,1,86,0
+ACC-6032,2026-Q2,Starter,FinTech,Outbound Sales,918.11,79.0,5,3,7,0,23,1
+ACC-6033,2026-Q3,Growth,FinTech,Outbound Sales,1370.58,249.0,3,9,7,0,31,1
+ACC-6034,2026-Q1,Growth,FinTech,Paid Search,1761.73,249.0,10,17,1,1,72,0
+ACC-6035,2026-Q4,Starter,FinTech,Organic / SEO,298.63,79.0,2,5,1,1,88,0
+ACC-6036,2026-Q3,Growth,Retail,Paid Search,1891.68,269.0,3,5,7,0,31,1
+ACC-6037,2026-Q2,Starter,Retail,Paid Search,1339.92,79.0,5,2,8,1,42,1
+ACC-6038,2026-Q1,Starter,Retail,Paid Search,1445.63,79.0,5,2,3,0,65,1
+ACC-6039,2026-Q2,Starter,Logistics,Organic / SEO,423.37,99.0,7,3,1,1,71,0
+ACC-6040,2026-Q2,Starter,Healthcare,Organic / SEO,203.68,79.0,7,3,2,1,81,0
+ACC-6041,2026-Q4,Starter,FinTech,Partner Referral,371.29,79.0,2,3,3,1,94,0
+ACC-6042,2026-Q4,Growth,Healthcare,Paid Search,1719.61,269.0,2,18,1,1,82,0
+ACC-6043,2026-Q3,Starter,Logistics,Organic / SEO,186.17,79.0,4,3,7,1,71,0
+ACC-6044,2026-Q4,Starter,Logistics,Organic / SEO,250.74,79.0,2,2,4,1,26,1
+ACC-6045,2026-Q4,Starter,Retail,Organic / SEO,284.25,79.0,1,2,4,0,35,1
+ACC-6046,2026-Q4,Starter,Healthcare,Paid Search,1124.04,79.0,1,2,7,0,58,1
+ACC-6047,2025-Q3,Starter,Retail,Partner Referral,471.49,79.0,16,5,7,1,83,0
+ACC-6048,2026-Q2,Growth,Retail,Partner Referral,563.09,249.0,7,18,2,1,63,0
+ACC-6049,2026-Q2,Starter,Logistics,Paid Search,1278.63,129.0,7,3,4,1,72,0
+ACC-6050,2025-Q3,Growth,FinTech,Paid Search,2296.02,299.0,6,8,4,0,23,1
+ACC-6051,2026-Q3,Starter,Retail,Outbound Sales,1010.73,179.0,2,2,4,0,54,1
+ACC-6052,2026-Q2,Starter,Logistics,Organic / SEO,238.33,99.0,4,3,2,0,48,1
+ACC-6053,2026-Q3,Starter,FinTech,Organic / SEO,344.24,79.0,4,4,4,1,73,0
+ACC-6054,2026-Q2,Starter,Retail,Partner Referral,386.47,179.0,7,5,1,1,83,0
+ACC-6055,2026-Q2,Growth,Logistics,Paid Search,1522.49,249.0,2,6,1,1,30,1
+ACC-6056,2026-Q3,Growth,Retail,Organic / SEO,504.13,299.0,1,10,3,1,35,1
+ACC-6057,2026-Q1,Growth,Healthcare,Partner Referral,642.22,349.0,10,16,4,0,79,0
+ACC-6058,2026-Q3,Enterprise,FinTech,Outbound Sales,3120.83,919.0,4,55,1,1,64,0
+ACC-6059,2025-Q3,Starter,Retail,Outbound Sales,988.09,79.0,12,1,9,0,51,1
+ACC-6060,2026-Q2,Starter,Retail,Outbound Sales,891.16,79.0,7,5,1,0,72,0
+ACC-6061,2026-Q3,Growth,Healthcare,Organic / SEO,514.66,269.0,3,10,6,0,78,1
+ACC-6062,2026-Q3,Starter,Healthcare,Outbound Sales,1200.23,99.0,3,3,4,1,32,1
+ACC-6063,2025-Q3,Starter,FinTech,Outbound Sales,828.42,179.0,6,3,4,0,30,1
+ACC-6064,2026-Q1,Growth,Healthcare,Paid Search,1750.52,249.0,10,11,3,0,62,0
+ACC-6065,2025-Q3,Starter,Retail,Organic / SEO,259.65,79.0,9,1,8,0,35,1
+ACC-6066,2026-Q4,Starter,Logistics,Organic / SEO,249.29,79.0,2,4,0,1,63,0
+ACC-6067,2026-Q3,Enterprise,FinTech,Outbound Sales,2750.95,899.0,3,17,0,1,34,1
+ACC-6068,2026-Q3,Starter,Logistics,Outbound Sales,1398.97,79.0,4,5,2,1,96,0
+ACC-6069,2026-Q4,Enterprise,Retail,Organic / SEO,761.74,899.0,2,55,6,1,85,0
+ACC-6070,2026-Q4,Starter,Retail,Outbound Sales,1004.11,79.0,2,4,1,1,76,0
+ACC-6071,2026-Q4,Starter,Retail,Partner Referral,298.76,79.0,1,1,9,0,58,1
+ACC-6072,2026-Q1,Starter,FinTech,Organic / SEO,434.16,129.0,4,1,5,0,65,1
+ACC-6073,2026-Q2,Starter,Logistics,Organic / SEO,353.74,99.0,5,2,7,0,24,1
+ACC-6074,2025-Q3,Enterprise,Retail,Paid Search,2905.19,899.0,16,33,4,1,58,0
+ACC-6075,2026-Q3,Growth,Retail,Outbound Sales,1477.28,249.0,2,9,3,0,73,1
+ACC-6076,2026-Q2,Starter,Healthcare,Outbound Sales,837.15,79.0,4,2,2,1,33,1
+ACC-6077,2026-Q2,Growth,Healthcare,Partner Referral,624.27,249.0,7,13,1,1,72,0
+ACC-6078,2026-Q4,Growth,Retail,Organic / SEO,460.24,249.0,2,13,4,0,57,0
+ACC-6079,2026-Q2,Starter,Logistics,Outbound Sales,874.95,179.0,7,4,4,0,72,0
+ACC-6080,2026-Q4,Growth,Logistics,Paid Search,1197.29,249.0,2,13,2,1,70,0
+ACC-6081,2025-Q3,Starter,FinTech,Organic / SEO,470.8,79.0,10,2,7,0,35,1
+ACC-6082,2026-Q4,Growth,Healthcare,Paid Search,1376.26,299.0,2,11,4,1,45,0
+ACC-6083,2025-Q3,Starter,FinTech,Outbound Sales,903.99,79.0,13,3,6,0,58,1
+ACC-6084,2026-Q4,Enterprise,FinTech,Partner Referral,1111.81,949.0,2,38,1,1,100,0
+ACC-6085,2026-Q2,Growth,Retail,Organic / SEO,546.18,249.0,7,18,1,1,65,0
+ACC-6086,2025-Q3,Starter,Retail,Paid Search,1171.51,79.0,16,5,4,1,57,0
+ACC-6087,2025-Q4,Starter,Healthcare,Paid Search,1282.21,79.0,13,4,4,1,56,0
+ACC-6088,2026-Q2,Enterprise,Retail,Outbound Sales,2620.14,899.0,7,35,1,1,73,0
+ACC-6089,2026-Q3,Starter,FinTech,Organic / SEO,232.04,79.0,4,5,4,1,75,0
+ACC-6090,2026-Q1,Growth,FinTech,Paid Search,1825.63,249.0,10,18,6,0,69,0
+ACC-6091,2026-Q4,Starter,FinTech,Organic / SEO,387.37,99.0,2,5,0,1,61,0
+ACC-6092,2026-Q3,Starter,FinTech,Organic / SEO,349.38,79.0,4,4,4,0,83,0
+ACC-6093,2026-Q1,Growth,Logistics,Organic / SEO,560.1,349.0,10,17,4,0,75,0
+ACC-6094,2026-Q4,Growth,FinTech,Organic / SEO,501.58,299.0,2,14,2,1,72,0
+ACC-6095,2026-Q2,Starter,Retail,Organic / SEO,353.58,79.0,5,2,7,0,38,1
+ACC-6096,2026-Q2,Growth,Healthcare,Outbound Sales,1574.86,249.0,7,17,3,1,80,0
+ACC-6097,2026-Q3,Growth,FinTech,Outbound Sales,1591.3,249.0,3,4,1,0,55,1
+ACC-6098,2026-Q2,Starter,FinTech,Partner Referral,248.35,99.0,7,3,2,1,65,0
+ACC-6099,2026-Q1,Enterprise,FinTech,Organic / SEO,789.86,949.0,10,36,3,1,79,0
+ACC-6100,2026-Q1,Growth,FinTech,Paid Search,1768.57,249.0,10,13,2,1,66,0
+ACC-6101,2025-Q4,Starter,Healthcare,Partner Referral,293.49,79.0,9,2,5,0,65,1
+ACC-6102,2026-Q1,Enterprise,FinTech,Outbound Sales,2505.23,949.0,10,53,1,1,86,0
+ACC-6103,2026-Q3,Starter,Logistics,Paid Search,1006.26,99.0,4,5,6,0,66,0
+ACC-6104,2025-Q3,Starter,Retail,Outbound Sales,983.26,79.0,16,4,4,1,66,0
+ACC-6105,2026-Q2,Starter,Logistics,Outbound Sales,1451.33,79.0,5,2,4,0,22,1
+ACC-6106,2026-Q1,Starter,Logistics,Outbound Sales,1202.83,79.0,8,3,2,1,50,1
+ACC-6107,2026-Q3,Starter,FinTech,Outbound Sales,1458.44,79.0,2,3,2,0,24,1
+ACC-6108,2025-Q4,Growth,Healthcare,Outbound Sales,1435.4,249.0,9,7,4,0,27,1
+ACC-6109,2026-Q3,Starter,FinTech,Paid Search,1347.42,79.0,2,1,4,1,46,1
+ACC-6110,2026-Q4,Starter,Logistics,Outbound Sales,759.66,99.0,2,5,5,0,86,0
+ACC-6111,2026-Q4,Growth,Logistics,Organic / SEO,518.34,249.0,2,14,2,1,70,0
+ACC-6112,2026-Q2,Starter,Logistics,Paid Search,1156.1,99.0,5,2,1,0,51,1
+ACC-6113,2026-Q3,Starter,Healthcare,Outbound Sales,835.38,79.0,3,2,2,1,25,1
+ACC-6114,2025-Q3,Growth,Healthcare,Partner Referral,618.24,249.0,16,16,2,0,84,0
+ACC-6115,2025-Q4,Growth,Retail,Paid Search,2282.17,249.0,10,8,5,1,34,1
+ACC-6116,2026-Q2,Growth,Retail,Organic / SEO,472.5,349.0,7,15,1,1,71,0
+ACC-6117,2026-Q4,Starter,Healthcare,Outbound Sales,1316.33,79.0,2,5,3,1,58,0
+ACC-6118,2026-Q3,Starter,Healthcare,Partner Referral,324.41,99.0,1,2,4,0,38,1
+ACC-6119,2026-Q2,Growth,FinTech,Outbound Sales,1300.11,269.0,5,8,2,0,85,1
+ACC-6120,2025-Q3,Starter,Retail,Partner Referral,467.29,99.0,16,4,4,1,94,0
+ACC-6121,2026-Q2,Enterprise,FinTech,Outbound Sales,2934.42,899.0,7,54,3,0,82,0
+ACC-6122,2025-Q3,Growth,Healthcare,Organic / SEO,451.28,269.0,16,11,1,1,88,0
+ACC-6123,2026-Q2,Starter,Healthcare,Outbound Sales,650.39,99.0,7,4,2,1,83,0
+ACC-6124,2025-Q4,Growth,Retail,Organic / SEO,594.15,249.0,6,5,1,0,11,1
+ACC-6125,2026-Q4,Growth,Healthcare,Paid Search,1915.24,249.0,2,12,0,1,74,0
+ACC-6126,2025-Q4,Starter,Retail,Paid Search,1360.74,79.0,10,2,4,0,22,1
+ACC-6127,2026-Q2,Starter,Retail,Paid Search,1475.16,79.0,2,2,7,0,13,1
+ACC-6128,2026-Q4,Starter,Healthcare,Outbound Sales,759.23,179.0,1,3,8,0,54,1
+ACC-6129,2026-Q2,Starter,Logistics,Organic / SEO,264.41,129.0,5,1,8,0,38,1
+ACC-6130,2026-Q3,Starter,Logistics,Paid Search,1868.63,99.0,4,4,2,1,69,0
+ACC-6131,2026-Q3,Growth,Logistics,Organic / SEO,375.33,249.0,3,10,6,0,46,1
+ACC-6132,2026-Q4,Starter,FinTech,Partner Referral,578.93,79.0,1,3,3,0,44,1
+ACC-6133,2026-Q2,Starter,Retail,Paid Search,639.31,79.0,3,1,4,1,37,1
+ACC-6134,2026-Q3,Starter,Retail,Outbound Sales,469.5,79.0,2,3,11,0,70,1
+ACC-6135,2026-Q3,Starter,Retail,Outbound Sales,1244.7,79.0,4,3,3,1,65,0
+ACC-6136,2025-Q4,Starter,Healthcare,Organic / SEO,185.0,99.0,13,3,5,0,94,0
+ACC-6137,2025-Q4,Growth,Retail,Organic / SEO,493.47,249.0,13,14,5,1,73,0
+ACC-6138,2026-Q4,Growth,Logistics,Organic / SEO,386.58,349.0,2,12,1,1,90,0
+ACC-6139,2026-Q4,Enterprise,FinTech,Paid Search,3290.82,919.0,2,44,2,1,65,0
+ACC-6140,2025-Q3,Growth,Retail,Organic / SEO,448.6,249.0,16,11,3,0,99,0
+ACC-6141,2025-Q3,Starter,Retail,Partner Referral,475.5,79.0,4,3,10,0,22,1
+ACC-6142,2025-Q3,Starter,Logistics,Organic / SEO,262.44,79.0,6,1,5,0,70,1
+ACC-6143,2026-Q3,Growth,Healthcare,Partner Referral,542.82,249.0,4,16,0,1,62,0
+ACC-6144,2026-Q2,Growth,Retail,Outbound Sales,1653.12,249.0,5,9,6,1,40,1
+ACC-6145,2025-Q4,Starter,Logistics,Paid Search,1748.81,79.0,7,1,11,0,64,1
+ACC-6146,2026-Q3,Starter,Healthcare,Paid Search,1137.72,79.0,4,3,1,1,92,0
+ACC-6147,2026-Q2,Enterprise,Healthcare,Organic / SEO,644.2,899.0,7,41,0,1,88,0
+ACC-6148,2025-Q3,Growth,Retail,Partner Referral,670.9,269.0,12,8,3,1,44,1
+ACC-6149,2026-Q4,Enterprise,FinTech,Partner Referral,885.05,899.0,1,16,2,0,49,1
+ACC-6150,2026-Q2,Enterprise,Logistics,Paid Search,3202.92,949.0,7,35,1,1,90,0
+ACC-6151,2026-Q1,Growth,Retail,Organic / SEO,286.85,249.0,10,11,8,0,82,0
+ACC-6152,2026-Q4,Starter,Retail,Paid Search,1660.91,79.0,2,2,5,0,37,1
+ACC-6153,2026-Q4,Starter,Healthcare,Outbound Sales,911.76,79.0,1,3,2,1,60,1
+ACC-6154,2025-Q4,Starter,Retail,Outbound Sales,1151.86,79.0,4,1,6,1,17,1
+ACC-6155,2026-Q1,Growth,FinTech,Paid Search,1225.83,249.0,6,7,3,1,28,1
+ACC-6156,2026-Q2,Starter,FinTech,Partner Referral,530.83,79.0,7,5,2,1,74,0
+ACC-6157,2026-Q4,Growth,FinTech,Outbound Sales,1067.21,249.0,2,11,0,1,84,0
+ACC-6158,2026-Q1,Starter,Logistics,Partner Referral,486.43,79.0,10,4,3,0,100,0
+ACC-6159,2026-Q1,Starter,Logistics,Organic / SEO,298.94,99.0,6,3,3,0,17,1
+ACC-6160,2025-Q4,Growth,Retail,Organic / SEO,369.78,249.0,13,12,3,1,66,0
+ACC-6161,2026-Q1,Growth,Healthcare,Organic / SEO,581.08,249.0,10,18,2,1,57,0
+ACC-6162,2025-Q4,Growth,FinTech,Organic / SEO,446.35,269.0,13,17,0,1,81,0
+ACC-6163,2025-Q3,Enterprise,Logistics,Partner Referral,1137.08,899.0,16,47,2,1,72,0
+ACC-6164,2026-Q2,Starter,Healthcare,Paid Search,1565.43,79.0,7,5,0,1,61,0
+ACC-6165,2026-Q2,Growth,Retail,Partner Referral,620.88,299.0,7,14,4,0,77,0
+ACC-6166,2026-Q1,Enterprise,Logistics,Partner Referral,1144.55,919.0,4,16,9,0,37,1
+ACC-6167,2026-Q2,Growth,Healthcare,Partner Referral,597.9,299.0,7,14,1,1,79,0
+ACC-6168,2026-Q1,Enterprise,Healthcare,Outbound Sales,2581.92,919.0,10,36,0,1,69,0
+ACC-6169,2026-Q4,Enterprise,Retail,Paid Search,2831.85,919.0,2,50,3,1,94,0
+ACC-6170,2026-Q4,Growth,Retail,Partner Referral,615.37,269.0,2,17,4,1,83,0
+ACC-6171,2026-Q4,Starter,FinTech,Paid Search,751.1,79.0,1,2,3,1,7,1
+ACC-6172,2026-Q1,Starter,Logistics,Organic / SEO,338.65,99.0,4,2,10,0,48,1
+ACC-6173,2026-Q1,Starter,FinTech,Partner Referral,458.71,129.0,10,5,3,1,93,0
+ACC-6174,2025-Q4,Starter,Retail,Paid Search,877.38,129.0,4,2,6,0,37,1
+ACC-6175,2026-Q1,Starter,Retail,Organic / SEO,327.45,79.0,3,1,2,0,50,1
+ACC-6176,2025-Q4,Starter,Logistics,Outbound Sales,1107.79,99.0,10,2,1,0,45,1
+ACC-6177,2026-Q3,Growth,FinTech,Paid Search,1446.84,299.0,1,4,3,1,50,1
+ACC-6178,2026-Q3,Starter,FinTech,Organic / SEO,282.82,79.0,2,1,11,0,39,1
+ACC-6179,2026-Q1,Starter,Retail,Outbound Sales,1176.69,99.0,10,3,2,1,66,0
+ACC-6180,2026-Q2,Growth,Logistics,Outbound Sales,1476.25,249.0,7,11,3,1,100,0
+ACC-6181,2025-Q3,Enterprise,Healthcare,Outbound Sales,2413.29,999.0,16,49,0,1,78,0
+ACC-6182,2025-Q3,Growth,FinTech,Outbound Sales,1673.74,249.0,10,9,8,0,47,1
+ACC-6183,2026-Q2,Growth,Healthcare,Outbound Sales,1471.48,349.0,7,14,1,1,72,0
+ACC-6184,2025-Q4,Enterprise,FinTech,Partner Referral,1283.87,949.0,13,49,3,1,78,0
+ACC-6185,2026-Q2,Enterprise,Retail,Outbound Sales,2953.95,899.0,7,54,5,1,82,0
+ACC-6186,2026-Q1,Starter,Logistics,Organic / SEO,201.61,79.0,10,3,6,0,72,0
+ACC-6187,2026-Q2,Starter,Healthcare,Organic / SEO,273.18,129.0,7,5,2,1,75,0
+ACC-6188,2025-Q4,Growth,Retail,Organic / SEO,447.0,249.0,13,14,1,1,82,0
+ACC-6189,2026-Q4,Starter,Retail,Organic / SEO,261.13,129.0,1,3,5,0,36,1
+ACC-6190,2025-Q3,Enterprise,Retail,Partner Referral,1069.2,899.0,13,27,1,1,40,1
+ACC-6191,2026-Q3,Starter,FinTech,Organic / SEO,264.62,79.0,4,4,6,1,48,0
+ACC-6192,2025-Q3,Enterprise,FinTech,Paid Search,2813.37,899.0,16,36,4,1,73,0
+ACC-6193,2025-Q3,Starter,FinTech,Paid Search,778.99,99.0,16,4,2,1,58,0
+ACC-6194,2026-Q3,Starter,FinTech,Outbound Sales,975.28,129.0,2,1,0,1,26,1
+ACC-6195,2026-Q4,Starter,Logistics,Partner Referral,441.86,99.0,2,3,7,0,60,1
+ACC-6196,2025-Q3,Enterprise,Logistics,Paid Search,3385.08,899.0,16,39,1,1,68,0
+ACC-6197,2026-Q3,Growth,FinTech,Organic / SEO,509.2,299.0,4,16,6,1,77,0
+ACC-6198,2025-Q4,Starter,FinTech,Outbound Sales,834.5,79.0,13,5,3,1,93,0
+ACC-6199,2026-Q1,Growth,Logistics,Paid Search,1947.55,249.0,10,18,1,1,89,0
